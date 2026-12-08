@@ -1,0 +1,2624 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manajemen Wali Kelas 7A & Bahasa Arab Kelas 7 - MTsN 3 Gorontalo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        kemenag: {
+                            50: '#e6f7ef',
+                            100: '#ceefe0',
+                            500: '#00875a',
+                            600: '#006d48',
+                            700: '#005437',
+                            800: '#003d27',
+                            900: '#002619',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        arabic: ['Amiri', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background: linear-gradient(135deg,
+                #005437 0%,
+                #00875a 35%,
+                #0284c7 60%,
+                #7c3aed 80%,
+                #db2777 100%);
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.93);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.45);
+            box-shadow: 0 16px 32px rgba(0, 0, 0, 0.14);
+        }
+
+        .glass-header {
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+        }
+
+        .arabic-text {
+            font-family: 'Amiri', serif;
+            direction: rtl;
+            line-height: 2.05;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.05);
+            border-radius: 10px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(0, 135, 90, 0.4);
+            border-radius: 10px;
+        }
+
+        .tab-panel {
+            display: none;
+        }
+        .tab-panel.active {
+            display: block;
+        }
+
+        @media print {
+            body {
+                background: #ffffff !important;
+                color: #000000 !important;
+            }
+            header, nav, .no-print, #toastNotification {
+                display: none !important;
+            }
+            .tab-panel {
+                display: none !important;
+            }
+            .tab-panel.print-active {
+                display: block !important;
+            }
+            .glass-card {
+                background: #ffffff !important;
+                border: none !important;
+                box-shadow: none !important;
+                backdrop-filter: none !important;
+                padding: 8px !important;
+            }
+            table {
+                width: 100% !important;
+                border-collapse: collapse !important;
+            }
+            th, td {
+                border: 1px solid #cbd5e1 !important;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-800 antialiased pb-12">
+
+    <!-- Header -->
+    <header class="glass-header sticky top-0 z-40 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+            <div class="flex flex-col lg:flex-row justify-between items-center gap-3">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-kemenag-600 rounded-2xl flex items-center justify-center text-white text-xl shadow">
+                        <i class="fa-solid fa-mosque"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-lg sm:text-xl font-extrabold text-kemenag-800 leading-tight">
+                            Manajemen Wali Kelas 7A & Bahasa Arab Kelas 7
+                        </h1>
+                        <p class="text-xs text-slate-600 font-medium">
+                            MTsN 3 Kab. Gorontalo • Pembelajaran & Administrasi (7A – 7G)
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-2 justify-center text-xs">
+                    <div class="bg-emerald-50 border border-emerald-200 text-emerald-900 px-3 py-1.5 rounded-xl flex items-center gap-2">
+                        <i class="fa-solid fa-user-tie text-emerald-600"></i>
+                        <div>
+                            <span class="block text-[10px] text-slate-500 uppercase font-semibold">Kepala Madrasah</span>
+                            <span class="font-bold">Doly Hanani, M.Pd.I.</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-cyan-50 border border-cyan-200 text-cyan-900 px-3 py-1.5 rounded-xl flex items-center gap-2">
+                        <i class="fa-solid fa-chalkboard-user text-cyan-600"></i>
+                        <div>
+                            <span class="block text-[10px] text-slate-500 uppercase font-semibold">Wali Kelas 7A & Guru Mapel</span>
+                            <span class="font-bold">Abdul Waris Mobonggi, S.Pd.I.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 space-y-6">
+
+        <!-- Navigation Tabs (7 Menu Lengkap) -->
+        <nav class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2 no-print">
+            <button onclick="switchTab('beranda')" id="tabbtn-beranda" class="nav-tab bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-3 rounded-xl shadow text-xs sm:text-sm flex items-center justify-center gap-1.5 transition">
+                <i class="fa-solid fa-house"></i> <span>Beranda</span>
+            </button>
+            <button onclick="switchTab('materi')" id="tabbtn-materi" class="nav-tab bg-purple-600 hover:bg-purple-700 text-white font-bold py-2.5 px-3 rounded-xl shadow text-xs sm:text-sm flex items-center justify-center gap-1.5 opacity-85 hover:opacity-100 transition">
+                <i class="fa-solid fa-book-open"></i> <span>Materi & Kaidah</span>
+            </button>
+            <button onclick="switchTab('latihan')" id="tabbtn-latihan" class="nav-tab bg-fuchsia-600 hover:bg-fuchsia-700 text-white font-bold py-2.5 px-3 rounded-xl shadow text-xs sm:text-sm flex items-center justify-center gap-1.5 opacity-85 hover:opacity-100 transition">
+                <i class="fa-solid fa-list-check"></i> <span>Bank Latihan</span>
+            </button>
+            <button onclick="switchTab('ujian')" id="tabbtn-ujian" class="nav-tab bg-rose-600 hover:bg-rose-700 text-white font-bold py-2.5 px-3 rounded-xl shadow text-xs sm:text-sm flex items-center justify-center gap-1.5 opacity-85 hover:opacity-100 transition">
+                <i class="fa-solid fa-file-pen"></i> <span>Formatif & Sumatif</span>
+            </button>
+            <button onclick="switchTab('kelompok')" id="tabbtn-kelompok" class="nav-tab bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2.5 px-3 rounded-xl shadow text-xs sm:text-sm flex items-center justify-center gap-1.5 opacity-85 hover:opacity-100 transition">
+                <i class="fa-solid fa-users"></i> <span>Tugas Kelompok</span>
+            </button>
+            <button onclick="switchTab('administrasi')" id="tabbtn-administrasi" class="nav-tab bg-teal-700 hover:bg-teal-800 text-white font-bold py-2.5 px-3 rounded-xl shadow text-xs sm:text-sm flex items-center justify-center gap-1.5 opacity-85 hover:opacity-100 transition">
+                <i class="fa-solid fa-table-list"></i> <span>Hadir & Nilai</span>
+            </button>
+            <button onclick="switchTab('obrolan')" id="tabbtn-obrolan" class="nav-tab bg-amber-500 hover:bg-amber-600 text-white font-bold py-2.5 px-3 rounded-xl shadow text-xs sm:text-sm flex items-center justify-center gap-1.5 opacity-85 hover:opacity-100 transition">
+                <i class="fa-solid fa-comments"></i> <span>Obrolan</span>
+                <span id="chatUnreadBadge" class="hidden px-2 py-0.5 text-[11px] font-extrabold rounded-full bg-rose-600 text-white shadow">0</span>
+            </button>
+        </nav>
+
+        <!-- Spirit Song & Share Bar -->
+        <div class="glass-card rounded-2xl p-4 border-l-8 border-l-emerald-500 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 no-print">
+            <div class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-gradient-to-tr from-emerald-600 to-teal-400 rounded-xl flex items-center justify-center text-white text-lg shrink-0">
+                    <i class="fa-solid fa-music"></i>
+                </div>
+                <div>
+                    <h2 class="font-bold text-slate-900 text-sm sm:text-base">Lagu Semangat Belajar — "Ayo Semangat Menuntut Ilmu"</h2>
+                    <p class="text-xs text-slate-600">Melodi penyemangat belajar siswa MTsN 3 Kab. Gorontalo (Web Audio Synthesizer aktif)</p>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+                <button type="button" onclick="toggleSpiritSong()" id="btnSpiritSong"
+                    class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow transition flex items-center gap-2">
+                    <i class="fa-solid fa-play"></i> <span>Putar Lagu Semangat</span>
+                </button>
+                <button type="button" onclick="shareViaWhatsApp()"
+                    class="px-3.5 py-2 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs sm:text-sm font-bold shadow transition flex items-center gap-1.5">
+                    <i class="fa-brands fa-whatsapp"></i> <span>Bagikan ke WA</span>
+                </button>
+                <button type="button" onclick="copyAppLink()"
+                    class="px-3.5 py-2 rounded-xl bg-slate-700 hover:bg-slate-800 text-white text-xs sm:text-sm font-bold shadow transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-link"></i> <span>Salin Tautan</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- ================= TAB 1: BERANDA & TUGAS ================= -->
+        <section id="tab-beranda" class="tab-panel active space-y-6">
+            <!-- Quick Student Selector & Manual Entry -->
+            <div class="glass-card rounded-3xl p-6 sm:p-8 no-print">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4 pb-3 border-b border-slate-200">
+                    <div>
+                        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 flex items-center gap-2">
+                            <i class="fa-solid fa-user-check text-emerald-600"></i>
+                            Pilihan Nama & Input Manual Siswa (7 RKB)
+                        </h2>
+                        <p class="text-xs text-slate-600">Pilih nama dari database Kelas 7 (urut A–Z) atau ketik nama baru untuk langsung masuk ke rekap kelas.</p>
+                    </div>
+                    <button type="button" onclick="switchTab('administrasi')" class="text-xs font-bold text-teal-700 hover:underline">
+                        Buka Tabel Lengkap Hadir & Nilai →
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Pilih RKB</label>
+                        <select id="homeRkbSelect" onchange="populateHomeStudentDropdown()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm font-bold text-slate-900">
+                            <option value="7A">RKB 7A</option>
+                            <option value="7B">RKB 7B</option>
+                            <option value="7C">RKB 7C</option>
+                            <option value="7D">RKB 7D</option>
+                            <option value="7E">RKB 7E</option>
+                            <option value="7F">RKB 7F</option>
+                            <option value="7G">RKB 7G</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Pilihan Cepat Nama Siswa</label>
+                        <select id="homeQuickNameSelect" onchange="handleHomeQuickNameChange()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm font-semibold text-slate-900">
+                            <option value="">-- Pilihan Cepat Nama Siswa --</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Ketik Nama Siswa Manual</label>
+                        <input type="text" id="homeManualNameInput" placeholder="Ketik nama siswa manual..." class="w-full px-3 py-2.5 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm text-slate-900">
+                    </div>
+
+                    <div class="flex items-end">
+                        <button type="button" onclick="addStudentFromHome()" class="w-full px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm shadow transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-user-plus"></i> Masukkan Nama
+                        </button>
+                    </div>
+                </div>
+
+                <div id="homeSelectedStudentPreview" class="mt-4 hidden p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-900 flex flex-wrap items-center justify-between gap-2">
+                    <span id="homeSelectedStudentText" class="font-bold"></span>
+                    <button type="button" onclick="switchTab('administrasi')" class="font-bold underline text-emerald-700">Lihat di Rekap Hadir & Nilai</button>
+                </div>
+            </div>
+
+            <!-- Duties & QR Code -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <div class="lg:col-span-2 glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold mb-2">Tugas Pokok & Tanggung Jawab</span>
+                        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Wali Kelas 7A & Guru Bahasa Arab Kelas 7</h2>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                            Diampu oleh <strong>Abdul Waris Mobonggi, S.Pd.I.</strong> • Diketahui Kepala Madrasah <strong>Doly Hanani, M.Pd.I.</strong>
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="p-4 rounded-2xl bg-blue-50/80 border border-blue-200">
+                            <h3 class="font-bold text-blue-900 text-sm sm:text-base mb-2 flex items-center gap-2">
+                                <i class="fa-solid fa-clipboard-user"></i> Tugas Pokok Wali Kelas 7A
+                            </h3>
+                            <ul class="text-xs sm:text-sm text-slate-700 space-y-1.5 list-disc list-inside">
+                                <li>Mengelola administrasi kelas 7A: struktur kelas, denah duduk, piket kebersihan, dan rekap absensi.</li>
+                                <li>Membina akhlakul karimah, kedisiplinan ibadah, dan semangat belajar peserta didik kelas 7A.</li>
+                                <li>Memantau perkembangan akademik & karakter serta berkoordinasi dengan guru mapel/BK/orang tua.</li>
+                                <li>Menyusun catatan perkembangan siswa untuk pelaporan hasil belajar (RDM).</li>
+                            </ul>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-purple-50/80 border border-purple-200">
+                            <h3 class="font-bold text-purple-900 text-sm sm:text-base mb-2 flex items-center gap-2">
+                                <i class="fa-solid fa-language"></i> Tugas Pokok Guru Bahasa Arab (7A–7G)
+                            </h3>
+                            <ul class="text-xs sm:text-sm text-slate-700 space-y-1.5 list-disc list-inside">
+                                <li>Mengajarkan 3 tema utama Bahasa Arab Kelas 7: <em>At-Ta'aruf</em>, <em>Al-Adawatul Madrasah</em>, dan <em>Al-Marafiqul Madrasah</em> beserta kaidahnya.</li>
+                                <li>Melatih 4 maharah: <em>Istima'</em> (22+ mufrodat & teks simakan), <em>Qira'ah</em> (bacaan panjang), <em>Hiwar</em> (percakapan lengkap), dan <em>Kitabah</em> (menulis & kaidah).</li>
+                                <li>Melaksanakan asesmen formatif, sumatif, dan tugas kelompok secara terukur.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- QR Code Box -->
+                <div class="glass-card rounded-3xl p-6 flex flex-col items-center justify-between text-center">
+                    <div class="w-full">
+                        <h3 class="font-extrabold text-slate-900 text-base sm:text-lg">QR Code Akses Aplikasi</h3>
+                        <p class="text-xs text-slate-600 mt-1">Atur tautan publik (misal GitHub Pages) agar bisa di-scan HP siswa dari mana saja.</p>
+                    </div>
+
+                    <div id="qrcodeBox" class="p-3 bg-white border-2 border-emerald-500 rounded-2xl shadow-inner my-4 flex items-center justify-center"></div>
+
+                    <div class="w-full space-y-2 text-left no-print">
+                        <label class="block text-[11px] font-bold text-slate-700">Tautan Publik Aplikasi (GitHub Pages / Hosting)</label>
+                        <div class="flex gap-1.5">
+                            <input type="text" id="publicUrlInput" placeholder="https://username.github.io/nama-repo/" class="flex-1 px-2.5 py-2 rounded-xl border border-slate-300 text-xs bg-white">
+                            <button type="button" onclick="savePublicUrl()" class="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">
+                                Simpan
+                            </button>
+                        </div>
+                        <p id="activeShareUrlLabel" class="text-[11px] text-slate-500 break-all font-mono"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TAB 2: MATERI & KAIDAH BAHASA ARAB ================= -->
+        <section id="tab-materi" class="tab-panel space-y-6">
+            <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-200">
+                    <div>
+                        <h2 class="text-xl sm:text-2xl font-extrabold text-purple-950">Materi 3 Tema, Kaidah Bahasa Arab & 4 Maharah</h2>
+                        <p class="text-xs sm:text-sm text-slate-600">Tiap tema memuat <strong>22+ kosakata (mufrodat) & teks istima'</strong>, <strong>bacaan qira'ah lengkap</strong>, <strong>dialog hiwar</strong>, dan <strong>latihan menulis kitabah</strong>.</p>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2">
+                        <button type="button" onclick="selectTheme('taaruf')" id="btnTheme-taaruf" class="theme-btn px-3.5 py-2 rounded-xl bg-purple-600 text-white text-xs font-bold shadow">
+                            1. At-Ta'aruf
+                        </button>
+                        <button type="button" onclick="selectTheme('adawat')" id="btnTheme-adawat" class="theme-btn px-3.5 py-2 rounded-xl bg-slate-200 text-slate-800 text-xs font-bold hover:bg-slate-300">
+                            2. Al-Adawatul Madrasah
+                        </button>
+                        <button type="button" onclick="selectTheme('marafiq')" id="btnTheme-marafiq" class="theme-btn px-3.5 py-2 rounded-xl bg-slate-200 text-slate-800 text-xs font-bold hover:bg-slate-300">
+                            3. Al-Marafiqul Madrasah
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Theme Overview, 22+ Mufrodat & Qawa'id Box -->
+                <div id="themeGrammarBanner" class="p-5 rounded-2xl bg-purple-50 border border-purple-200 space-y-4"></div>
+
+                <!-- Maharah Selector -->
+                <div class="flex flex-wrap gap-2">
+                    <button type="button" onclick="selectMaharah('istima')" id="btnMaharah-istima" class="maharah-btn px-4 py-2 rounded-xl bg-teal-600 text-white text-xs font-bold shadow">
+                        Istima' (Menyimak & 22+ Mufrodat)
+                    </button>
+                    <button type="button" onclick="selectMaharah('qiraah')" id="btnMaharah-qiraah" class="maharah-btn px-4 py-2 rounded-xl bg-slate-200 text-slate-800 text-xs font-bold hover:bg-slate-300">
+                        Qira'ah (Teks Bacaan)
+                    </button>
+                    <button type="button" onclick="selectMaharah('hiwar')" id="btnMaharah-hiwar" class="maharah-btn px-4 py-2 rounded-xl bg-slate-200 text-slate-800 text-xs font-bold hover:bg-slate-300">
+                        Hiwar (Percakapan)
+                    </button>
+                    <button type="button" onclick="selectMaharah('kitabah')" id="btnMaharah-kitabah" class="maharah-btn px-4 py-2 rounded-xl bg-slate-200 text-slate-800 text-xs font-bold hover:bg-slate-300">
+                        Kitabah (Menulis & Kaidah)
+                    </button>
+                </div>
+
+                <!-- Maharah Content & Audio -->
+                <div id="maharahContentBox" class="p-5 rounded-2xl bg-white border border-slate-200 space-y-4"></div>
+
+                <div class="flex justify-end">
+                    <button type="button" onclick="openBankLatihanFromMateri()" class="px-4 py-2.5 rounded-xl bg-fuchsia-600 hover:bg-fuchsia-700 text-white text-xs sm:text-sm font-bold shadow">
+                        <i class="fa-solid fa-arrow-right mr-1"></i> Buka Paket Latihan Lengkap (Bank Latihan)
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TAB 3: BANK LATIHAN BANYAK (TAMRINAAT & KAIDAH) ================= -->
+        <section id="tab-latihan" class="tab-panel space-y-6">
+            <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-4 border-b border-slate-200">
+                    <div>
+                        <span class="inline-block px-3 py-0.5 rounded-full bg-fuchsia-100 text-fuchsia-800 text-xs font-bold mb-1">
+                            Latihan Terstruktur & Beragam Variasi Soal
+                        </span>
+                        <h2 class="text-xl sm:text-2xl font-extrabold text-fuchsia-950">Bank Latihan Soal Bahasa Arab Kelas 7 (Tamrinaat)</h2>
+                        <p class="text-xs sm:text-sm text-slate-600">Pilih paket latihan per tema, maharah, maupun kaidah (<em>qawa'id</em>), lalu periksa skor otomatis.</p>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2">
+                        <select id="bankThemeSelect" onchange="renderBankLatihan()" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm font-bold text-purple-950">
+                            <option value="taaruf">Tema 1: At-Ta'aruf</option>
+                            <option value="adawat">Tema 2: Al-Adawatul Madrasah</option>
+                            <option value="marafiq">Tema 3: Al-Marafiqul Madrasah</option>
+                        </select>
+                        <select id="bankCategorySelect" onchange="renderBankLatihan()" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm font-bold text-fuchsia-950">
+                            <option value="all">Semua Paket Latihan (15 Soal)</option>
+                            <option value="istima">Paket 1: Istima' & Mufrodat</option>
+                            <option value="qiraah">Paket 2: Qira'ah & Pemahaman Teks</option>
+                            <option value="hiwar">Paket 3: Hiwar & Ungkapan Dialog</option>
+                            <option value="kitabah">Paket 4: Kitabah & Kaidah (Qawa'id)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="bankSummaryBanner" class="p-4 rounded-2xl bg-fuchsia-50 border border-fuchsia-200 flex flex-wrap items-center justify-between gap-3"></div>
+                <div id="bankQuestionsContainer" class="space-y-4"></div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+                    <div class="flex flex-wrap gap-2">
+                        <button type="button" onclick="gradeBankLatihan()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow">
+                            <i class="fa-solid fa-check-double mr-1"></i> Periksa Semua Jawaban Latihan
+                        </button>
+                        <button type="button" onclick="resetBankLatihanAnswers()" class="px-4 py-2.5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs sm:text-sm font-bold">
+                            <i class="fa-solid fa-rotate-left mr-1"></i> Ulangi Latihan
+                        </button>
+                    </div>
+                    <div id="bankResultBox" class="hidden px-4 py-2.5 rounded-xl bg-emerald-100 border border-emerald-300 text-emerald-950 font-extrabold text-xs sm:text-sm"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TAB 4: FORMATIF & SUMATIF ================= -->
+        <section id="tab-ujian" class="tab-panel space-y-6">
+            <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-slate-200">
+                    <div>
+                        <h2 class="text-xl sm:text-2xl font-extrabold text-rose-950">Asesmen Formatif & Sumatif Bahasa Arab Kelas 7</h2>
+                        <p class="text-xs sm:text-sm text-slate-600">Pilih jenis ujian, isi nama siswa, lalu hitung dan simpan nilai otomatis.</p>
+                    </div>
+
+                    <div class="flex gap-2">
+                        <button type="button" onclick="selectExamType('formatif')" id="btnExam-formatif" class="exam-btn px-4 py-2 rounded-xl bg-rose-600 text-white text-xs sm:text-sm font-bold shadow">
+                            Tes Formatif
+                        </button>
+                        <button type="button" onclick="selectExamType('sumatif')" id="btnExam-sumatif" class="exam-btn px-4 py-2 rounded-xl bg-slate-200 text-slate-800 text-xs sm:text-sm font-bold hover:bg-slate-300">
+                            Tes Sumatif
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 bg-rose-50/70 p-4 rounded-2xl border border-rose-200">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Kelas / RKB</label>
+                        <select id="examRkbSelect" onchange="populateExamStudentOptions()" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm font-bold">
+                            <option value="7A">RKB 7A</option>
+                            <option value="7B">RKB 7B</option>
+                            <option value="7C">RKB 7C</option>
+                            <option value="7D">RKB 7D</option>
+                            <option value="7E">RKB 7E</option>
+                            <option value="7F">RKB 7F</option>
+                            <option value="7G">RKB 7G</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Pilih Nama dari Database</label>
+                        <select id="examQuickStudentSelect" onchange="handleExamQuickStudent()" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm font-semibold">
+                            <option value="">-- Pilih Nama Siswa --</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Nama Peserta Ujian</label>
+                        <input type="text" id="examStudentName" placeholder="Contoh: Abd. Hakim Buheli" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm">
+                    </div>
+                </div>
+
+                <div id="examQuestionsContainer" class="space-y-4"></div>
+
+                <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                    <button type="button" onclick="submitExam()" class="px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-bold shadow">
+                        <i class="fa-solid fa-paper-plane mr-1"></i> Kirim & Hitung Nilai Ujian
+                    </button>
+                    <div id="examScoreBox" class="hidden px-4 py-2.5 rounded-xl bg-emerald-100 border border-emerald-300 text-emerald-950 font-extrabold text-sm"></div>
+                </div>
+
+                <div class="pt-4 border-t border-slate-200 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                            <h3 class="text-base sm:text-lg font-extrabold text-slate-900">Rekap Hasil Ujian Tersimpan</h3>
+                            <p class="text-xs text-slate-600">Nilai yang dikirim tersimpan dan bisa langsung dipindahkan ke kolom nilai di tab <strong>Hadir & Nilai</strong>.</p>
+                        </div>
+                        <button type="button" onclick="clearExamHistory()" class="px-3 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold">
+                            <i class="fa-solid fa-trash-can mr-1"></i> Hapus Riwayat Ujian
+                        </button>
+                    </div>
+                    <div id="examHistoryList" class="space-y-2"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TAB 5: TUGAS KELOMPOK ================= -->
+        <section id="tab-kelompok" class="tab-panel space-y-6">
+            <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+                <div class="pb-4 border-b border-slate-200">
+                    <h2 class="text-xl sm:text-2xl font-extrabold text-indigo-950">Tugas Kelompok & Proyek Bahasa Arab (7A – 7G)</h2>
+                    <p class="text-xs sm:text-sm text-slate-600">Catat kelompok dan nilai proyek percakapan (<em>hiwar</em>), mufrodat, atau maket fasilitas madrasah.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-3 bg-indigo-50/70 p-4 rounded-2xl border border-indigo-200">
+                    <select id="groupRkbSelect" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm font-bold">
+                        <option value="7A">RKB 7A</option>
+                        <option value="7B">RKB 7B</option>
+                        <option value="7C">RKB 7C</option>
+                        <option value="7D">RKB 7D</option>
+                        <option value="7E">RKB 7E</option>
+                        <option value="7F">RKB 7F</option>
+                        <option value="7G">RKB 7G</option>
+                    </select>
+                    <input type="text" id="groupNameInput" placeholder="Nama Kelompok (misal: Kelompok 1 - Ta'aruf)" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm">
+                    <input type="text" id="groupMembersInput" placeholder="Anggota Kelompok" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm">
+                    <div class="flex gap-2">
+                        <input type="number" id="groupScoreInput" min="0" max="100" value="88" class="w-24 px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm font-bold text-center">
+                        <button type="button" onclick="addGroupTask()" class="flex-1 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold shadow">
+                            Simpan
+                        </button>
+                    </div>
+                </div>
+
+                <div id="groupTaskList" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            </div>
+        </section>
+
+        <!-- ================= TAB 6: HADIR & NILAI (7 RKB) ================= -->
+        <section id="tab-administrasi" class="tab-panel space-y-6">
+            <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-slate-200">
+                    <div>
+                        <h2 id="adminHeading" class="text-xl sm:text-2xl font-extrabold text-teal-950">Rekap Hadir & Nilai — RKB 7A</h2>
+                        <p class="text-xs sm:text-sm text-slate-600">Kelola kehadiran, nilai 4 maharah + kelompok, tambah/hapus siswa, atau cetak rekap.</p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-2 no-print">
+                        <button type="button" onclick="resetMasterDataToDefault()"
+                            class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow flex items-center gap-1.5"
+                            title="Muat ulang daftar nama siswa 7A-7G (A-Z) terbaru">
+                            <i class="fa-solid fa-rotate"></i> Muat Ulang Master 7A–7G
+                        </button>
+
+                        <select id="adminThemeSelect" onchange="changeAdminTheme(this.value)" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm font-bold text-purple-900">
+                            <option value="taaruf">Tema 1: At-Ta'aruf</option>
+                            <option value="adawat">Tema 2: Al-Adawatul Madrasah</option>
+                            <option value="marafiq">Tema 3: Al-Marafiqul Madrasah</option>
+                        </select>
+
+                        <select id="adminRkbSelect" onchange="changeAdminRkb(this.value)" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm font-bold text-slate-900">
+                            <option value="7A">Kelas 7A</option>
+                            <option value="7B">Kelas 7B</option>
+                            <option value="7C">Kelas 7C</option>
+                            <option value="7D">Kelas 7D</option>
+                            <option value="7E">Kelas 7E</option>
+                            <option value="7F">Kelas 7F</option>
+                            <option value="7G">Kelas 7G</option>
+                        </select>
+
+                        <button type="button" onclick="openManageStudentsModal()" class="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs sm:text-sm font-bold shadow flex items-center gap-1.5">
+                            <i class="fa-solid fa-users-gear"></i> Kelola & Hapus Master Siswa
+                        </button>
+
+                        <button type="button" onclick="printAdminReport()" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-900 text-white text-xs sm:text-sm font-bold shadow flex items-center gap-1.5">
+                            <i class="fa-solid fa-print"></i> Cetak Rekap
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Add Student Bar inside Admin -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3 bg-teal-50/70 p-4 rounded-2xl border border-teal-200 no-print">
+                    <select id="adminQuickStudentSelect" onchange="handleAdminQuickSelect()" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm font-semibold">
+                        <option value="">-- Pilih Nama Siswa dari Database --</option>
+                    </select>
+                    <input type="text" id="adminNewStudentInput" placeholder="Atau ketik nama siswa baru..." class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm">
+                    <button type="button" onclick="addStudentFromAdmin()" class="px-4 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs sm:text-sm font-bold shadow flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-plus"></i> Tambah ke Tabel RKB
+                    </button>
+                </div>
+
+                <!-- Rincian Aspek Penilaian Per Tema & Maharah Sebelum Tabel Rekap -->
+                <div id="assessmentAspectsBox" class="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-teal-50/90 via-white to-purple-50/80 border border-teal-200 space-y-4"></div>
+
+                <!-- Rekap Ringkasan Nilai Semua Maharah pada Tema Terpilih -->
+                <div id="themeRecapSummaryBox" class="p-4 rounded-2xl bg-slate-900 text-white flex flex-wrap items-center justify-between gap-4"></div>
+
+                <!-- Table -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-xs sm:text-sm border-collapse">
+                        <thead>
+                            <tr class="bg-teal-700 text-white">
+                                <th class="p-3 text-center">No</th>
+                                <th class="p-3">Nama Siswa</th>
+                                <th class="p-3 text-center">Hadir</th>
+                                <th class="p-3 text-center">Istima'<br><span class="text-[10px] font-normal opacity-90">(2 Aspek)</span></th>
+                                <th class="p-3 text-center">Qira'ah<br><span class="text-[10px] font-normal opacity-90">(2 Aspek)</span></th>
+                                <th class="p-3 text-center">Hiwar<br><span class="text-[10px] font-normal opacity-90">(2 Aspek)</span></th>
+                                <th class="p-3 text-center">Kitabah<br><span class="text-[10px] font-normal opacity-90">(2 Aspek)</span></th>
+                                <th class="p-3 text-center">Kelompok</th>
+                                <th class="p-3 text-center">Rekap Tema<br><span class="text-[10px] font-normal opacity-90">(Semua Maharah)</span></th>
+                                <th class="p-3 text-center no-print">Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminTableBody" class="divide-y divide-slate-200 bg-white"></tbody>
+                    </table>
+                </div>
+
+                <!-- Signature Block for Print -->
+                <div class="hidden print:block pt-8 mt-6 border-t border-slate-300">
+                    <div class="flex justify-between items-start text-xs text-slate-900 px-6">
+                        <div class="text-center space-y-14">
+                            <p>Mengetahui,<br>Kepala MTsN 3 Kab. Gorontalo</p>
+                            <p class="font-bold underline text-sm">Doly Hanani, M.Pd.I.</p>
+                        </div>
+                        <div class="text-center space-y-12">
+                            <p id="printDateLabel">Gorontalo<br>Wali Kelas 7A / Guru Bahasa Arab</p>
+                            <p class="font-bold underline text-sm">Abdul Waris Mobonggi, S.Pd.I.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TAB 7: RUANG OBROLAN ================= -->
+        <section id="tab-obrolan" class="tab-panel space-y-6">
+            <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-200">
+                    <div>
+                        <h2 class="text-xl sm:text-2xl font-extrabold text-amber-950">Ruang Obrolan Kelas 7A & Bahasa Arab</h2>
+                        <p class="text-xs sm:text-sm text-slate-600">Tanya jawab & informasi pembelajaran antara guru dan siswa.</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button type="button" onclick="toggleChatSound()" id="btnChatSound" class="px-3 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 border border-amber-300 text-xs font-bold">
+                            <i class="fa-solid fa-bell mr-1"></i> Suara Notif: ON
+                        </button>
+                        <button type="button" onclick="clearChat()" class="px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold">
+                            <i class="fa-solid fa-trash-can mr-1"></i> Bersihkan Obrolan
+                        </button>
+                    </div>
+                </div>
+
+                <div id="chatNotifBanner" class="hidden p-3 rounded-xl bg-amber-100 border border-amber-300 text-amber-950 text-xs sm:text-sm font-bold flex items-center justify-between gap-2">
+                    <span id="chatNotifBannerText">Ada pesan baru di Ruang Obrolan.</span>
+                    <button type="button" onclick="dismissChatNotifBanner()" class="text-xs underline font-extrabold">Tutup</button>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3 bg-amber-50/80 p-3 rounded-xl border border-amber-200 text-xs font-bold">
+                    <span>Kirim sebagai:</span>
+                    <label class="inline-flex items-center gap-1.5 cursor-pointer">
+                        <input type="radio" name="chatRole" value="Guru" checked> Abdul Waris Mobonggi, S.Pd.I.
+                    </label>
+                    <label class="inline-flex items-center gap-1.5 cursor-pointer">
+                        <input type="radio" name="chatRole" value="Siswa"> Siswa Kelas 7
+                    </label>
+                </div>
+
+                <div id="chatBox" class="h-72 overflow-y-auto custom-scrollbar p-4 rounded-2xl bg-white border border-slate-200 space-y-3"></div>
+
+                <form onsubmit="sendChat(event)" class="flex gap-2">
+                    <input type="text" id="chatInput" placeholder="Ketik pesan atau pertanyaan..." required class="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm">
+                    <button type="submit" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-bold text-sm shadow">
+                        Kirim
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modal Manage Master Students -->
+    <div id="manageStudentsModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4 no-print">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 max-h-[85vh] flex flex-col">
+            <div class="flex justify-between items-center border-b pb-3 mb-3">
+                <h3 class="font-extrabold text-slate-900 text-base sm:text-lg flex items-center gap-2">
+                    <i class="fa-solid fa-users-slash text-rose-600"></i> Kelola & Hapus Master Nama Siswa
+                </h3>
+                <button type="button" onclick="closeManageStudentsModal()" class="text-slate-400 hover:text-slate-700 text-lg">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <p class="text-xs text-slate-600 mb-3">Hapus nama siswa dari database master agar tidak muncul lagi pada pilihan dropdown bawaan.</p>
+            <div id="masterStudentsList" class="overflow-y-auto custom-scrollbar flex-1 space-y-2 pr-1 mb-4"></div>
+            <div class="pt-3 border-t flex justify-end">
+                <button type="button" onclick="closeManageStudentsModal()" class="px-4 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-bold">
+                    Selesai
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toastNotification" class="fixed bottom-5 right-5 bg-slate-900 text-white px-4 py-3 rounded-2xl shadow-xl transform translate-y-20 opacity-0 transition-all duration-300 z-50 text-xs sm:text-sm font-medium flex items-center gap-2 no-print">
+        <i class="fa-solid fa-circle-check text-emerald-400"></i>
+        <span id="toastMessage"></span>
+    </div>
+
+    <script>
+        const STORAGE_KEYS = {
+            MASTER_STUDENTS: 'mtsn3_master_students_v2',
+            ADMIN_RECORDS: 'mtsn3_admin_records_v2',
+            EXAM_HISTORY: 'mtsn3_exam_history_v2',
+            GROUP_TASKS: 'mtsn3_group_tasks_v2',
+            CHAT_MESSAGES: 'mtsn3_chat_messages_v2',
+            CHAT_UNREAD: 'mtsn3_chat_unread_v2',
+            CHAT_SOUND: 'mtsn3_chat_sound_v2',
+            PUBLIC_URL: 'mtsn3_public_url_v2'
+        };
+
+        const DEFAULT_MASTER_STUDENTS = [
+            // Kelas 7A (A-Z)
+            { id: 's-7a-2', name: 'Abd. Hakim Buheli', rkb: '7A' },
+            { id: 's-7a-1', name: 'Abdul Djalil Hinelo', rkb: '7A' },
+            { id: 's-7a-22', name: 'Adelia Wumu', rkb: '7A' },
+            { id: 's-7a-23', name: 'AdeliaPutri Yahya', rkb: '7A' },
+            { id: 's-7a-27', name: 'Azzahra Merinka Rachman', rkb: '7A' },
+            { id: 's-7a-3', name: 'Elfatah Arya P Sian Sugito', rkb: '7A' },
+            { id: 's-7a-4', name: 'Ervito Alifiandr Agan', rkb: '7A' },
+            { id: 's-7a-5', name: 'Fahri Lamusu', rkb: '7A' },
+            { id: 's-7a-6', name: 'Fajar Athari Bilondatu', rkb: '7A' },
+            { id: 's-7a-24', name: 'Khansa Aurora Kuki', rkb: '7A' },
+            { id: 's-7a-25', name: 'Khumayira Nur Said', rkb: '7A' },
+            { id: 's-7a-26', name: 'Klara Niko Batena', rkb: '7A' },
+            { id: 's-7a-7', name: 'Moh. Aril Ramadhani Pidu', rkb: '7A' },
+            { id: 's-7a-8', name: 'Moh. Haykal Buloto', rkb: '7A' },
+            { id: 's-7a-9', name: 'Muh. Bilal Modjo', rkb: '7A' },
+            { id: 's-7a-18', name: 'Mulia Saputri Koki', rkb: '7A' },
+            { id: 's-7a-19', name: 'Musdalifah Husuna', rkb: '7A' },
+            { id: 's-7a-20', name: 'Mutia Latifa Gafar', rkb: '7A' },
+            { id: 's-7a-21', name: 'Nabila Puti Aliysia', rkb: '7A' },
+            { id: 's-7a-10', name: 'Nandito Ferhald Suryanto', rkb: '7A' },
+            { id: 's-7a-11', name: 'Nazril Usman', rkb: '7A' },
+            { id: 's-7a-14', name: "Nur'ain Azzahra Mahmud", rkb: '7A' },
+            { id: 's-7a-13', name: "Nur'ain Zaskia Alimun", rkb: '7A' },
+            { id: 's-7a-15', name: 'Nurhapsyifa Suwandi', rkb: '7A' },
+            { id: 's-7a-12', name: 'Raka Gusti Igiasi Tadulo', rkb: '7A' },
+            { id: 's-7a-16', name: 'Sartin Parmin', rkb: '7A' },
+            { id: 's-7a-17', name: 'Shahira Bachtiar', rkb: '7A' },
+
+            // Kelas 7B (A-Z)
+            { id: 's-7b-16', name: 'Aina Anandia Putri R Ali', rkb: '7B' },
+            { id: 's-7b-17', name: 'Aira Naila Artarnasyam', rkb: '7B' },
+            { id: 's-7b-18', name: 'Aisya Nur Atalia Yahya', rkb: '7B' },
+            { id: 's-7b-28', name: 'Aura Latisa Aqweena S .S', rkb: '7B' },
+            { id: 's-7b-5', name: 'Fadil Muh. Batalipu', rkb: '7B' },
+            { id: 's-7b-2', name: 'Fadil Putra Pradana', rkb: '7B' },
+            { id: 's-7b-6', name: 'Fahmi Ismail M. Hasan', rkb: '7B' },
+            { id: 's-7b-25', name: 'Maringka Maharani Buka', rkb: '7B' },
+            { id: 's-7b-26', name: 'Marsya Maram', rkb: '7B' },
+            { id: 's-7b-27', name: 'Maryam Ismail Karim', rkb: '7B' },
+            { id: 's-7b-4', name: 'Moh. Farhan A. Bakari', rkb: '7B' },
+            { id: 's-7b-10', name: 'Muh. Alif Dunggio', rkb: '7B' },
+            { id: 's-7b-11', name: 'Muh. Bilal Pratama', rkb: '7B' },
+            { id: 's-7b-1', name: 'Muh. Dwi Putra Jafri', rkb: '7B' },
+            { id: 's-7b-3', name: 'Muh. Fajar Anugrah Ointu', rkb: '7B' },
+            { id: 's-7b-12', name: 'Muh. Saiful Noho', rkb: '7B' },
+            { id: 's-7b-13', name: 'Nadin Azzahra Bakari', rkb: '7B' },
+            { id: 's-7b-14', name: 'Nadifa Aulia Mahadjani', rkb: '7B' },
+            { id: 's-7b-15', name: 'Nafiza Magfira Djibu', rkb: '7B' },
+            { id: 's-7b-19', name: 'NursaQidah P. Padang', rkb: '7B' },
+            { id: 's-7b-20', name: 'Nurul Sahnaz A.F Hilumalo', rkb: '7B' },
+            { id: 's-7b-21', name: 'Nuzrul Fida Lahiyali', rkb: '7B' },
+            { id: 's-7b-7', name: 'Rajif Putra Regu', rkb: '7B' },
+            { id: 's-7b-8', name: 'Ramdan Ismail', rkb: '7B' },
+            { id: 's-7b-22', name: 'Sri Jubaida Uno', rkb: '7B' },
+            { id: 's-7b-23', name: 'Syafira Puyri Samadi', rkb: '7B' },
+            { id: 's-7b-24', name: 'Syafira Y Jafar', rkb: '7B' },
+            { id: 's-7b-9', name: 'Syawal Ali', rkb: '7B' },
+
+            // Kelas 7C (A-Z)
+            { id: 's-7c-28', name: 'Adelia Mahmud', rkb: '7C' },
+            { id: 's-7c-12', name: 'Afaf Ramadhani Asy Syaima', rkb: '7C' },
+            { id: 's-7c-14', name: 'Afika Inara Ayunda Alayya', rkb: '7C' },
+            { id: 's-7c-13', name: 'Afika Pratiwi A.Tomelo', rkb: '7C' },
+            { id: 's-7c-16', name: 'Afni Aulia Kasim', rkb: '7C' },
+            { id: 's-7c-3', name: 'Ali Yahya Mawardi', rkb: '7C' },
+            { id: 's-7c-2', name: 'Alfat Muh. Ulkiba', rkb: '7C' },
+            { id: 's-7c-4', name: 'Alif Dj. Nani', rkb: '7C' },
+            { id: 's-7c-21', name: 'Anisa Idrus', rkb: '7C' },
+            { id: 's-7c-23', name: 'Aqila Daud', rkb: '7C' },
+            { id: 's-7c-27', name: 'Gadira Arisah', rkb: '7C' },
+            { id: 's-7c-22', name: 'Hajriaty Hapsa Arif', rkb: '7C' },
+            { id: 's-7c-7', name: 'Moh. Abizar Sun Lasoma', rkb: '7C' },
+            { id: 's-7c-10', name: 'Moh. Rivaldi Antu', rkb: '7C' },
+            { id: 's-7c-11', name: 'Moh. Suryadi Bagou', rkb: '7C' },
+            { id: 's-7c-1', name: 'Muh. Khairul Azzam Ardjaja', rkb: '7C' },
+            { id: 's-7c-9', name: 'Muh. Khairil bachreazy', rkb: '7C' },
+            { id: 's-7c-6', name: 'Muh. Rangga Bumulo', rkb: '7C' },
+            { id: 's-7c-24', name: 'Mukmin Abas Giu', rkb: '7C' },
+            { id: 's-7c-26', name: 'Nafla Syaqira Prasetia', rkb: '7C' },
+            { id: 's-7c-20', name: 'Nazifah Astila Rahma Karim', rkb: '7C' },
+            { id: 's-7c-18', name: 'Pratishta Rayadinata', rkb: '7C' },
+            { id: 's-7c-19', name: 'Putri Salsabila Pongoliu', rkb: '7C' },
+            { id: 's-7c-25', name: 'Sakira Ajahra', rkb: '7C' },
+            { id: 's-7c-17', name: 'Sri Alifah Dawali', rkb: '7C' },
+            { id: 's-7c-15', name: 'St. Khumairah Abas', rkb: '7C' },
+            { id: 's-7c-5', name: 'Syean Abizar Bakri', rkb: '7C' },
+            { id: 's-7c-8', name: 'Ziar Fikri S. Katili', rkb: '7C' },
+
+            // Kelas 7D (A-Z)
+            { id: 's-7d-3', name: 'Abd. Rahman Gani', rkb: '7D' },
+            { id: 's-7d-4', name: 'Abizar Rizki Mohamad', rkb: '7D' },
+            { id: 's-7d-14', name: 'Alika Neva Lahamutu', rkb: '7D' },
+            { id: 's-7d-15', name: 'Alisya Nurmaulida Hunawa', rkb: '7D' },
+            { id: 's-7d-8', name: 'Aqmal Feb. Naida', rkb: '7D' },
+            { id: 's-7d-7', name: 'Asyraf Palalu', rkb: '7D' },
+            { id: 's-7d-19', name: 'Balqis Khairunnisa Asi', rkb: '7D' },
+            { id: 's-7d-20', name: 'Cahya Nur Aswad', rkb: '7D' },
+            { id: 's-7d-21', name: 'Chairunnisa Abubakar', rkb: '7D' },
+            { id: 's-7d-22', name: 'Fatmawati Doya', rkb: '7D' },
+            { id: 's-7d-1', name: 'Gafarullah Ente', rkb: '7D' },
+            { id: 's-7d-2', name: 'Hairun Mutalib Usman', rkb: '7D' },
+            { id: 's-7d-26', name: 'Inaya Rahmatia Zahra', rkb: '7D' },
+            { id: 's-7d-27', name: 'Isra Bilontalo', rkb: '7D' },
+            { id: 's-7d-12', name: 'Latifa Indah Abdullah', rkb: '7D' },
+            { id: 's-7d-13', name: 'Letisa Karlita Aquina', rkb: '7D' },
+            { id: 's-7d-9', name: 'Moh. Alfhazril', rkb: '7D' },
+            { id: 's-7d-10', name: 'Moh. Djamil Asshobari', rkb: '7D' },
+            { id: 's-7d-11', name: 'Moh. Fadhil Faisal', rkb: '7D' },
+            { id: 's-7d-23', name: 'Nagita Domili', rkb: '7D' },
+            { id: 's-7d-24', name: 'Nurhayati Yunus', rkb: '7D' },
+            { id: 's-7d-25', name: 'Nurjahra Dapato', rkb: '7D' },
+            { id: 's-7d-5', name: 'Rafa Naufal Suleman', rkb: '7D' },
+            { id: 's-7d-6', name: 'Rahmad Ikbal Tuli', rkb: '7D' },
+            { id: 's-7d-28', name: 'Sartin Latif', rkb: '7D' },
+            { id: 's-7d-16', name: 'Siti Khumairah Pakaya', rkb: '7D' },
+            { id: 's-7d-17', name: 'Siti Qumaira Sadiki', rkb: '7D' },
+            { id: 's-7d-18', name: 'Siti Regina Abdullah', rkb: '7D' },
+
+            // Kelas 7E (A-Z)
+            { id: 's-7e-12', name: 'Adiba Azzahra Kamumu', rkb: '7E' },
+            { id: 's-7e-13', name: 'Adinda Fransiska Yusuf', rkb: '7E' },
+            { id: 's-7e-10', name: 'Al Basyir Mantali', rkb: '7E' },
+            { id: 's-7e-11', name: 'Alif Ziyad Halunteki', rkb: '7E' },
+            { id: 's-7e-23', name: 'Deswita Khumaira Usman', rkb: '7E' },
+            { id: 's-7e-24', name: 'Diva Naura Kai', rkb: '7E' },
+            { id: 's-7e-25', name: 'Dzakira Talita Z.A', rkb: '7E' },
+            { id: 's-7e-2', name: 'Faturrahman K UI', rkb: '7E' },
+            { id: 's-7e-1', name: 'Hanif Abad Lamondji', rkb: '7E' },
+            { id: 's-7e-14', name: 'Hanifa Humaira Husa', rkb: '7E' },
+            { id: 's-7e-15', name: 'Hanna Inayah Rizal Djafar', rkb: '7E' },
+            { id: 's-7e-16', name: 'Hawaria Billa Yunus', rkb: '7E' },
+            { id: 's-7e-18', name: 'Kayla Mikaila Mahari Moh.', rkb: '7E' },
+            { id: 's-7e-17', name: 'Maryam Sia', rkb: '7E' },
+            { id: 's-7e-3', name: 'Moh. Allfahri Akase', rkb: '7E' },
+            { id: 's-7e-4', name: 'Moh. Irsan Dama', rkb: '7E' },
+            { id: 's-7e-5', name: 'Moh. Khairul Bandangan', rkb: '7E' },
+            { id: 's-7e-9', name: 'Moh. Rehan Y', rkb: '7E' },
+            { id: 's-7e-21', name: 'Nafi Slakina Hakude', rkb: '7E' },
+            { id: 's-7e-26', name: 'Naura Nazhifa Zakaria', rkb: '7E' },
+            { id: 's-7e-27', name: 'Naura Syakila Mamonto', rkb: '7E' },
+            { id: 's-7e-22', name: 'Putri Sepmawati Abduraham', rkb: '7E' },
+            { id: 's-7e-8', name: 'Reza Farhan Ibrahim', rkb: '7E' },
+            { id: 's-7e-19', name: 'Sri Fahira Tomayahu', rkb: '7E' },
+            { id: 's-7e-20', name: 'Sri Safiani Abdullah', rkb: '7E' },
+            { id: 's-7e-6', name: 'Varelsky Whilian Basri', rkb: '7E' },
+            { id: 's-7e-7', name: 'Zaidan Safaraz Talha', rkb: '7E' },
+
+            // Kelas 7F (A-Z)
+            { id: 's-7f-3', name: 'Adnan Janujaz Laiya', rkb: '7F' },
+            { id: 's-7f-15', name: 'Adresia Syaqyila Madu', rkb: '7F' },
+            { id: 's-7f-4', name: 'Ahmad Fauzan Gani', rkb: '7F' },
+            { id: 's-7f-2', name: 'Ahmad Nur Hidayat Koem', rkb: '7F' },
+            { id: 's-7f-17', name: 'Aldira Mutmainnah Kabula', rkb: '7F' },
+            { id: 's-7f-10', name: 'Alpais Abudulah', rkb: '7F' },
+            { id: 's-7f-11', name: 'Almira Lasoma', rkb: '7F' },
+            { id: 's-7f-12', name: 'Andi Tabila Aburera', rkb: '7F' },
+            { id: 's-7f-13', name: 'Atika Zahra Harun', rkb: '7F' },
+            { id: 's-7f-5', name: 'Ihsan Fadil Bau', rkb: '7F' },
+            { id: 's-7f-18', name: 'Jazira Fathiah Sadi', rkb: '7F' },
+            { id: 's-7f-19', name: 'Kesya Purnama Bilondatu', rkb: '7F' },
+            { id: 's-7f-6', name: 'Khairul Syabriady Matuwala', rkb: '7F' },
+            { id: 's-7f-20', name: 'Latifa Ainun Bora', rkb: '7F' },
+            { id: 's-7f-7', name: 'M. Farlan Bakari', rkb: '7F' },
+            { id: 's-7f-8', name: 'Moh. Israjudin Djibran', rkb: '7F' },
+            { id: 's-7f-26', name: 'Muh. Alfatan Kadir', rkb: '7F' },
+            { id: 's-7f-9', name: 'Muh. Nazrullah Djafar', rkb: '7F' },
+            { id: 's-7f-1', name: 'Muhaimin Al Asqotullah', rkb: '7F' },
+            { id: 's-7f-14', name: 'Nadin Bakhtiar', rkb: '7F' },
+            { id: 's-7f-23', name: 'Nur Ain Saefullah', rkb: '7F' },
+            { id: 's-7f-24', name: 'Nur Amiandra Husain', rkb: '7F' },
+            { id: 's-7f-25', name: 'Nur Syifa Hanapi', rkb: '7F' },
+            { id: 's-7f-21', name: 'St Ayisah Tantu', rkb: '7F' },
+            { id: 's-7f-16', name: 'St. Khumairah Talalu', rkb: '7F' },
+            { id: 's-7f-22', name: 'Syahqyila Maulidia Rahman', rkb: '7F' },
+
+            // Kelas 7G (A-Z)
+            { id: 's-7g-21', name: 'Aqilah Filzah Andri Kilo', rkb: '7G' },
+            { id: 's-7g-27', name: 'Aqifah Naila Antu', rkb: '7G' },
+            { id: 's-7g-22', name: 'Aqillah Khairin Putri Luntaya', rkb: '7G' },
+            { id: 's-7g-23', name: 'Ashillah Namora Husain', rkb: '7G' },
+            { id: 's-7g-24', name: 'Aulia Kalapati', rkb: '7G' },
+            { id: 's-7g-25', name: 'Ayira Mustafa', rkb: '7G' },
+            { id: 's-7g-1', name: 'Daffa Ibnu Hafizh Djabli', rkb: '7G' },
+            { id: 's-7g-2', name: 'Dzul Gian Ardhani Panto', rkb: '7G' },
+            { id: 's-7g-26', name: 'Farah Alya Abdul gani', rkb: '7G' },
+            { id: 's-7g-18', name: 'Fatimah Hasan', rkb: '7G' },
+            { id: 's-7g-19', name: 'Humaira Dali', rkb: '7G' },
+            { id: 's-7g-12', name: 'Mahardika Pratama Pomalingo', rkb: '7G' },
+            { id: 's-7g-5', name: 'Moh. Ali Ashari Karim', rkb: '7G' },
+            { id: 's-7g-6', name: 'Moh. Alim Abas', rkb: '7G' },
+            { id: 's-7g-7', name: 'Moh. Danial Akutu', rkb: '7G' },
+            { id: 's-7g-8', name: 'Moh. Fahril Tuli', rkb: '7G' },
+            { id: 's-7g-9', name: 'Moh. Rivai Dunggio', rkb: '7G' },
+            { id: 's-7g-4', name: 'Muh. Ravista Gumohung', rkb: '7G' },
+            { id: 's-7g-3', name: 'Muhammad Ihsan Al Fatih', rkb: '7G' },
+            { id: 's-7g-17', name: 'Rahmatia Ramadhani Usman', rkb: '7G' },
+            { id: 's-7g-10', name: 'Rapia Rendi Isa', rkb: '7G' },
+            { id: 's-7g-20', name: 'Rifka Ramadhani Bakari', rkb: '7G' },
+            { id: 's-7g-11', name: 'Rizki Harusnya Genti', rkb: '7G' },
+            { id: 's-7g-13', name: 'Tria Ayla Kintanti Giola', rkb: '7G' },
+            { id: 's-7g-14', name: 'Zara Nadia Akhyar Habibie', rkb: '7G' },
+            { id: 's-7g-15', name: 'Zenab Pobi', rkb: '7G' },
+            { id: 's-7g-16', name: 'Zurayfa Aulia Putri Yusuf', rkb: '7G' }
+        ];
+
+        function sortStudentsAlphabetically(list) {
+            return [...list].sort((a, b) =>
+                (a.name || '').trim().localeCompare((b.name || '').trim(), 'id', { sensitivity: 'base' })
+            );
+        }
+
+        function getCanonicalRkbList(rkb) {
+            return sortStudentsAlphabetically(
+                DEFAULT_MASTER_STUDENTS.filter(s => s.rkb === rkb)
+            );
+        }
+
+        function safeStorageGet(key) {
+            try {
+                return window.localStorage.getItem(key);
+            } catch (e) {
+                return null;
+            }
+        }
+
+        function safeStorageSet(key, val) {
+            try {
+                window.localStorage.setItem(key, val);
+                return true;
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function safeStorageRemove(key) {
+            try {
+                window.localStorage.removeItem(key);
+            } catch (e) {}
+        }
+
+        let memoryFallback = {
+            master: sortStudentsAlphabetically(DEFAULT_MASTER_STUDENTS),
+            admin: null
+        };
+
+        function getMasterStudents() {
+            const raw = safeStorageGet(STORAGE_KEYS.MASTER_STUDENTS);
+            const rkbs = ['7A', '7B', '7C', '7D', '7E', '7F', '7G'];
+            let parsed = [];
+            if (raw) {
+                try {
+                    const tmp = JSON.parse(raw);
+                    if (Array.isArray(tmp)) parsed = tmp;
+                } catch (e) {}
+            }
+
+            const merged = [];
+            rkbs.forEach(rkb => {
+                const canonical = getCanonicalRkbList(rkb);
+                const fromStorage = sortStudentsAlphabetically(parsed.filter(s => s && s.rkb === rkb));
+                if (fromStorage.length >= canonical.length && fromStorage.length > 0) {
+                    merged.push(...fromStorage);
+                } else {
+                    canonical.forEach(c => merged.push({ ...c }));
+                }
+            });
+
+            memoryFallback.master = merged;
+            safeStorageSet(STORAGE_KEYS.MASTER_STUDENTS, JSON.stringify(merged));
+            return merged;
+        }
+
+        function saveMasterStudents(list) {
+            const sorted = sortStudentsAlphabetically(Array.isArray(list) ? list : DEFAULT_MASTER_STUDENTS);
+            memoryFallback.master = sorted;
+            safeStorageSet(STORAGE_KEYS.MASTER_STUDENTS, JSON.stringify(sorted));
+        }
+
+        function buildDefaultAdminRecords() {
+            const records = { '7A': [], '7B': [], '7C': [], '7D': [], '7E': [], '7F': [], '7G': [] };
+            ['7A', '7B', '7C', '7D', '7E', '7F', '7G'].forEach((rkb, rIdx) => {
+                getCanonicalRkbList(rkb).forEach((s, idx) => {
+                    records[rkb].push({
+                        id: Date.now() + (rIdx * 100) + idx + Math.random(),
+                        name: s.name,
+                        hadir: 'Hadir',
+                        istima: 85,
+                        qiraah: 85,
+                        hiwar: 85,
+                        kitabah: 85,
+                        kelompok: 88
+                    });
+                });
+            });
+            return records;
+        }
+
+        function getAdminRecordsAll() {
+            const raw = safeStorageGet(STORAGE_KEYS.ADMIN_RECORDS);
+            const rkbs = ['7A', '7B', '7C', '7D', '7E', '7F', '7G'];
+            let parsed = {};
+            if (raw) {
+                try {
+                    const tmp = JSON.parse(raw);
+                    if (tmp && typeof tmp === 'object') parsed = tmp;
+                } catch (e) {}
+            }
+
+            const clean = {};
+            rkbs.forEach((rkb, rIdx) => {
+                const canonicalNames = getCanonicalRkbList(rkb);
+                const existing = sortStudentsAlphabetically(Array.isArray(parsed[rkb]) ? parsed[rkb] : []);
+                if (existing.length >= canonicalNames.length && existing.length > 0) {
+                    clean[rkb] = existing;
+                } else {
+                    clean[rkb] = canonicalNames.map((s, idx) => ({
+                        id: Date.now() + (rIdx * 100) + idx + Math.random(),
+                        name: s.name,
+                        hadir: 'Hadir',
+                        istima: 85,
+                        qiraah: 85,
+                        hiwar: 85,
+                        kitabah: 85,
+                        kelompok: 88
+                    }));
+                }
+            });
+
+            memoryFallback.admin = clean;
+            safeStorageSet(STORAGE_KEYS.ADMIN_RECORDS, JSON.stringify(clean));
+            return clean;
+        }
+
+        function saveAdminRecordsAll(allRecords) {
+            const rkbs = ['7A', '7B', '7C', '7D', '7E', '7F', '7G'];
+            const clean = {};
+            rkbs.forEach(rkb => {
+                clean[rkb] = sortStudentsAlphabetically(Array.isArray(allRecords[rkb]) ? allRecords[rkb] : []);
+            });
+            memoryFallback.admin = clean;
+            safeStorageSet(STORAGE_KEYS.ADMIN_RECORDS, JSON.stringify(clean));
+        }
+
+        function resetMasterDataToDefault() {
+            Object.values(STORAGE_KEYS).forEach(key => {
+                if (key !== STORAGE_KEYS.PUBLIC_URL) {
+                    safeStorageRemove(key);
+                }
+            });
+
+            const sortedMaster = sortStudentsAlphabetically(DEFAULT_MASTER_STUDENTS);
+            memoryFallback.master = sortedMaster;
+            safeStorageSet(STORAGE_KEYS.MASTER_STUDENTS, JSON.stringify(sortedMaster));
+
+            const freshRecords = buildDefaultAdminRecords();
+            memoryFallback.admin = freshRecords;
+            safeStorageSet(STORAGE_KEYS.ADMIN_RECORDS, JSON.stringify(freshRecords));
+
+            populateHomeStudentDropdown();
+            populateAdminQuickSelect();
+            populateExamStudentOptions();
+            renderAssessmentAspects(currentAdminTheme);
+            renderAdminTable(currentAdminRkb);
+            renderBankLatihan();
+            renderExamHistory();
+            renderGroupTasks();
+            renderChat();
+            showToast('Data master siswa 7A–7G (A–Z) & seluruh menu berhasil dimuat ulang.');
+        }
+
+        const THEMES = {
+            taaruf: {
+                title: 'Tema 1: التَّعَارُفُ (At-Ta\'aruf — Perkenalan)',
+                mufrodat: [
+                    { ar: 'اِسْمِي', id: 'Namaku' },
+                    { ar: 'اِسْمُكَ / اِسْمُكِ', id: 'Namamu (lk / pr)' },
+                    { ar: 'اِسْمُهُ / اِسْمُهَا', id: 'Namanya (lk / pr)' },
+                    { ar: 'أَنَا', id: 'Saya / Aku' },
+                    { ar: 'أَنْتَ / أَنْتِ', id: 'Kamu (lk / pr)' },
+                    { ar: 'هُوَ / هِيَ', id: 'Dia (lk / pr)' },
+                    { ar: 'طَالِبٌ / طَالِبَةٌ', id: 'Siswa / Siswi' },
+                    { ar: 'مُدَرِّسٌ / مُدَرِّسَةٌ', id: 'Guru (lk / pr)' },
+                    { ar: 'صَدِيقٌ / صَدِيقَةٌ', id: 'Teman (lk / pr)' },
+                    { ar: 'مِنْ أَيْنَ؟', id: 'Dari mana?' },
+                    { ar: 'مَا اسْمُكَ؟', id: 'Siapa namamu?' },
+                    { ar: 'كَيْفَ حَالُكَ؟', id: 'Bagaimana kabarmu?' },
+                    { ar: 'بِخَيْرٍ وَالْحَمْدُ لِلَّهِ', id: 'Baik, alhamdulillah' },
+                    { ar: 'أَهْلًا وَسَهْلًا', id: 'Selamat datang' },
+                    { ar: 'أَهْلًا بِكَ', id: 'Selamat datang juga' },
+                    { ar: 'مَرْحَبًا', id: 'Halo / Selamat datang' },
+                    { ar: 'غُورُونْتَالُو', id: 'Gorontalo' },
+                    { ar: 'مَدْرَسَةٌ ثَانَوِيَّةٌ', id: 'Madrasah Tsanawiyah' },
+                    { ar: 'فَصْلٌ سَابِعٌ', id: 'Kelas tujuh (7)' },
+                    { ar: 'بَيْتٌ', id: 'Rumah' },
+                    { ar: 'قَرِيبٌ', id: 'Dekat' },
+                    { ar: 'بَعِيدٌ', id: 'Jauh' },
+                    { ar: 'شُكْرًا', id: 'Terima kasih' },
+                    { ar: 'مَعَ السَّلَامَةِ', id: 'Sampai jumpa' }
+                ],
+                aspects: {
+                    istima: {
+                        label: 'Istima\' (Menyimak)',
+                        items: [
+                            'Ketepatan mencocokkan gambar identitas/perkenalan dan kata/kalimat Bahasa Arab yang disimak.',
+                            'Ketepatan penulisan kata atau kalimat Bahasa Arab yang benar berdasarkan teks/bunyi yang disimak.'
+                        ]
+                    },
+                    qiraah: {
+                        label: 'Qira\'ah (Membaca)',
+                        items: [
+                            'Ketepatan pelafalan harakat, makhraj, dan intonasi saat membaca teks perkenalan.',
+                            'Ketepatan memahami informasi pokok dalam bacaan identitas diri dan asal daerah.'
+                        ]
+                    },
+                    hiwar: {
+                        label: 'Hiwar (Berbicara)',
+                        items: [
+                            'Ketepatan bertanya dan menjawab identitas (nama, kelas, asal) menggunakan dhamir yang sesuai.',
+                            'Kelancaran dan kesantunan berdialog sederhana dalam Bahasa Arab.'
+                        ]
+                    },
+                    kitabah: {
+                        label: 'Kitabah (Menulis)',
+                        items: [
+                            'Ketepatan penulisan huruf, sambungan, dan harakat kata/kalimat perkenalan.',
+                            'Ketepatan menyusun kalimat perkenalan sederhana sesuai kaidah.'
+                        ]
+                    },
+                    kelompok: {
+                        label: 'Tugas Kelompok',
+                        items: [
+                            'Kekompakan dan keaktifan anggota kelompok saat menyusun & memeragakan dialog perkenalan.',
+                            'Ketepatan penyajian hasil proyek perkenalan teman sekelas dalam Bahasa Arab.'
+                        ]
+                    }
+                },
+                grammarTitle: 'Kaidah Bahasa Arab: Dhamir Munfashil (هُوَ / هِيَ / أَنْتَ / أَنْتِ / أَنَا) & Isim Isyarah',
+                grammarNotes: [
+                    '<strong>هُوَ</strong> digunakan untuk kata ganti orang ketiga laki-laki (dia lk), sedangkan <strong>هِيَ</strong> untuk perempuan (dia pr).',
+                    '<strong>أَنْتَ</strong> (kamu lk) dan <strong>أَنْتِ</strong> (kamu pr) dipakai saat menyapa lawan bicara langsung.',
+                    'Kata tanya <strong>مَا اسْمُكَ؟</strong> (siapa namamu - lk) dan <strong>مَا اسْمُكِ؟</strong> (siapa namamu - pr).'
+                ],
+                maharah: {
+                    istima: {
+                        heading: 'Maharah Istima\' — Teks Simakan Lengkap (24 Mufrodat Perkenalan)',
+                        arabic: 'السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. أَهْلًا وَسَهْلًا بِكُمْ. اِسْمِي أَحْمَدُ، وَأَنَا طَالِبٌ جَدِيدٌ فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ الْإِسْلَامِيَّةِ الْحُكُومِيَّةِ ٣ غُورُونْتَالُو فِي الْفَصْلِ السَّابِعِ أ. هَذَا صَدِيقِي، اِسْمُهُ عَلِيٌّ، هُوَ طَالِبٌ نَشِيطٌ مِنْ غُورُونْتَالُو. وَهَذِهِ صَدِيقَتِي، اِسْمُهَا فَاطِمَةُ، هِيَ طَالِبَةٌ مُجْتَهِدَةٌ. بَيْتِي قَرِيبٌ مِنَ الْمَدْرَسَةِ، وَبَيْتُهَا بَعِيدٌ قَلِيلًا. مَا اسْمُكَ يَا أَخِي؟ وَمَا اسْمُكِ يَا أُخْتِي؟ كَيْفَ حَالُكُمْ؟ بِخَيْرٍ وَالْحَمْدُ لِلَّهِ. شُكْرًا عَلَى لِقَائِكُمْ، وَمَعَ السَّلَامَةِ.',
+                        indo: 'Assalamu\'alaikum warahmatullahi wabarakatuh. Selamat datang. Namaku Ahmad, aku siswa baru di MTsN 3 Gorontalo di kelas 7A. Ini temanku, namanya Ali, ia siswa rajin dari Gorontalo. Dan ini temanku, namanya Fatimah, ia siswi bersungguh-sungguh. Rumahku dekat dari madrasah, dan rumahnya agak jauh. Siapa namamu wahai saudaraku? Siapa namamu wahai saudariku? Bagaimana kabar kalian? Baik, alhamdulillah. Terima kasih atas pertemuan kalian, sampai jumpa.'
+                    },
+                    qiraah: {
+                        heading: 'Maharah Qira\'ah — Teks Bacaan Identitas & Perkenalan',
+                        arabic: 'أَهْلًا وَسَهْلًا فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ الْإِسْلَامِيَّةِ الْحُكُومِيَّةِ ٣ غُورُونْتَالُو. أَنَا طَالِبٌ فِي الْفَصْلِ السَّابِعِ، اِسْمِي حَسَنٌ. أَسْكُنُ فِي قَرْيَةٍ قَرِيبَةٍ مِنَ الْمَدْرَسَةِ. مُدَرِّسُنَا فِي اللُّغَةِ الْعَرَبِيَّةِ أُسْتَاذٌ عَبْدُ الْوَارِثِ، هُوَ مُدَرِّسٌ مَاهِرٌ وَمَحْبُوبٌ. لِي أَصْدِقَاءُ كَثِيرُونَ فِي الْفَصْلِ، مِنْهُمْ زَيْدٌ وَعَائِشَةُ. نَحْنُ نَتَعَلَّمُ اللُّغَةَ الْعَرَبِيَّةَ بِسُرُورٍ وَنَشَاطٍ كُلَّ يَوْمٍ.',
+                        indo: 'Selamat datang di MTsN 3 Gorontalo. Aku siswa kelas tujuh, namaku Hasan. Aku tinggal di desa yang dekat dari madrasah. Guru Bahasa Arab kami adalah Ustadz Abdul Waris, beliau guru yang terampil dan disukai. Aku punya banyak teman di kelas, di antaranya Zaid dan Aisyah. Kami belajar Bahasa Arab dengan gembira dan semangat setiap hari.'
+                    },
+                    hiwar: {
+                        heading: 'Maharah Hiwar — Percakapan Lengkap Berkenalan (4 Penutur / Dialog Berantai)',
+                        arabic: 'فَارِسٌ: اَلسَّلَامُ عَلَيْكُمْ، مَرْحَبًا بِكُمْ.\nسَلْمَى: وَعَلَيْكُمُ السَّلَامُ، أَهْلًا وَسَهْلًا.\nفَارِسٌ: مَا اسْمُكَ يَا أَخِي؟\nطَارِقٌ: اِسْمِي طَارِقٌ. وَمَا اسْمُكِ أَنْتِ؟\nسَلْمَى: اِسْمِي سَلْمَى. أَنَا طَالِبَةٌ فِي الْفَصْلِ السَّابِعِ أ.\nطَارِقٌ: مِنْ أَيْنَ أَنْتِ يَا سَلْمَى؟\nسَلْمَى: أَنَا مِنْ غُورُونْتَالُو. وَمِنْ أَيْنَ أَنْتَ يَا طَارِقُ؟\nطَارِقٌ: أَنَا مِنْ لِمْبُوتُو أَيْضًا. كَيْفَ حَالُكُمْ جَمِيعًا؟\nفَارِسٌ وَسَلْمَى: نَحْنُ بِخَيْرٍ وَالْحَمْدُ لِلَّهِ. شُكْرًا، إِلَى اللِّقَاءِ.',
+                        indo: 'Faris: Assalamu\'alaikum, selamat datang. | Salma: Wa\'alaikumussalam, selamat datang. | Faris: Siapa namamu wahai saudaraku? | Thariq: Namaku Thariq. Dan siapa namamu? | Salma: Namaku Salma. Aku siswi kelas 7A. | Thariq: Dari mana asalmu wahai Salma? | Salma: Aku dari Gorontalo. Dari mana asalmu Thariq? | Thariq: Aku dari Limboto juga. Bagaimana kabar kalian semua? | Faris & Salma: Kami baik, alhamdulillah. Terima kasih, sampai jumpa.'
+                    },
+                    kitabah: {
+                        heading: 'Maharah Kitabah — Latihan Menulis Kalimat & Menyusun Identitas',
+                        arabic: '١. اِسْمِي ... ، وَأَنَا طَالِبٌ / طَالِبَةٌ فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ الْإِسْلَامِيَّةِ.\n٢. هَذَا صَدِيقِي، اِسْمُهُ ... ، هُوَ مِنْ ...\n٣. هَذِهِ صَدِيقَتِي، اِسْمُهَا ... ، هِيَ فِي الْفَصْلِ السَّابِعِ.\n٤. أَنَا أُحِبُّ اللُّغَةَ الْعَرَبِيَّةَ وَالْقُرْآنَ الْكَرِيمَ.',
+                        indo: '1. Namaku ..., dan aku siswa/siswi di madrasah tsanawiyah. | 2. Ini temanku, namanya ..., ia dari .... | 3. Ini temanku, namanya ..., ia di kelas tujuh. | 4. Aku menyukai Bahasa Arab dan Al-Qur\'an yang mulia.'
+                    }
+                }
+            },
+            adawat: {
+                title: 'Tema 2: الْأَدَوَاتُ الْمَدْرَسِيَّةُ (Al-Adawatul Madrasah — Perlengkapan Sekolah)',
+                mufrodat: [
+                    { ar: 'كِتَابٌ', id: 'Buku' },
+                    { ar: 'قَلَمٌ', id: 'Pulpen' },
+                    { ar: 'قَلَمُ رَصَاصٍ', id: 'Pensil' },
+                    { ar: 'كُرَّاسَةٌ', id: 'Buku tulis' },
+                    { ar: 'مِسْطَرَةٌ', id: 'Penggaris' },
+                    { ar: 'مِمْحَاةٌ', id: 'Penghapus' },
+                    { ar: 'مِبْرَاةٌ', id: 'Rautan' },
+                    { ar: 'حَقِيبَةٌ', id: 'Tas sekolah' },
+                    { ar: 'مَكْتَبٌ', id: 'Meja' },
+                    { ar: 'كُرْسِيٌّ', id: 'Kursi' },
+                    { ar: 'سَبُّورَةٌ', id: 'Papan tulis' },
+                    { ar: 'طَبَّاشِيرُ', id: 'Kapur tulis' },
+                    { ar: 'مِقْلَمَةٌ', id: 'Kotak pensil' },
+                    { ar: 'خَرِيطَةٌ', id: 'Peta' },
+                    { ar: 'مِقَصٌّ', id: 'Gunting' },
+                    { ar: 'قَامُوسٌ', id: 'Kamus' },
+                    { ar: 'وَرَقَةٌ', id: 'Kertas' },
+                    { ar: 'دَفْتَرٌ', id: 'Buku catatan' },
+                    { ar: 'مِنْضَدَةٌ', id: 'Meja kecil' },
+                    { ar: 'لَوْحَةٌ', id: 'Papan pajangan' },
+                    { ar: 'مَا هَذَا؟', id: 'Apa ini? (lk)' },
+                    { ar: 'مَا هَذِهِ؟', id: 'Apa ini? (pr)' },
+                    { ar: 'عَلَى', id: 'Di atas' },
+                    { ar: 'فِي', id: 'Di dalam' }
+                ],
+                aspects: {
+                    istima: {
+                        label: 'Istima\' (Menyimak)',
+                        items: [
+                            'Ketepatan mencocokkan gambar perlengkapan sekolah dan kata/kalimat Bahasa Arab yang disimak.',
+                            'Ketepatan penulisan kata atau kalimat Bahasa Arab yang benar dari bunyi/simakan perlengkapan belajar.'
+                        ]
+                    },
+                    qiraah: {
+                        label: 'Qira\'ah (Membaca)',
+                        items: [
+                            'Ketepatan membaca kosakata benda sekolah (كِتَابٌ، قَلَمٌ، مِسْطَرَةٌ، حَقِيبَةٌ).',
+                            'Ketepatan membedakan makna kalimat dengan isim isyarah dekat dan jauh.'
+                        ]
+                    },
+                    hiwar: {
+                        label: 'Hiwar (Berbicara)',
+                        items: [
+                            'Ketepatan bertanya dan menjawab nama benda menggunakan مَا هَذَا / مَا هَذِهِ / مَا تِلْكَ.',
+                            'Kesesuaian jenis mudzakkar dan muannats dalam percakapan.'
+                        ]
+                    },
+                    kitabah: {
+                        label: 'Kitabah (Menulis)',
+                        items: [
+                            'Ketepatan penulisan kata/kalimat Bahasa Arab nama alat tulis dan perlengkapan sekolah.',
+                            'Ketepatan melengkapi atau menyalin kalimat berpola isim isyarah + isim.'
+                        ]
+                    },
+                    kelompok: {
+                        label: 'Tugas Kelompok',
+                        items: [
+                            'Ketepatan mengelompokkan benda mudzakkar dan muannats secara kolaboratif.',
+                            'Ketepatan presentasi hasil labelisasi benda kelas dalam Bahasa Arab.'
+                        ]
+                    }
+                },
+                grammarTitle: 'Kaidah Bahasa Arab: Isim Isyarah (هَذَا / هَذِهِ / ذَلِكَ / تِلْكَ) & Mudzakkar-Muannats',
+                grammarNotes: [
+                    '<strong>هَذَا</strong> / <strong>ذَلِكَ</strong> digunakan untuk isim <em>mudzakkar</em> (umumnya tanpa <em>ta marbuthah</em> ة), seperti <strong>كِتَابٌ</strong> dan <strong>قَلَمٌ</strong>.',
+                    '<strong>هَذِهِ</strong> / <strong>تِلْكَ</strong> digunakan untuk isim <em>muannats</em> (umumnya berakhiran <em>ta marbuthah</em> ة), seperti <strong>مِسْطَرَةٌ</strong> dan <strong>حَقِيبَةٌ</strong>.'
+                ],
+                maharah: {
+                    istima: {
+                        heading: 'Maharah Istima\' — Teks Simakan Lengkap (24 Mufrodat Alat Sekolah)',
+                        arabic: 'هَذِهِ حَقِيبَتِي الْجَدِيدَةُ. فِي الْحَقِيبَةِ كِتَابٌ، وَقَلَمٌ، وَقَلَمُ رَصَاصٍ، وَكُرَّاسَةٌ، وَمِسْطَرَةٌ، وَمِمْحَاةٌ، وَمِبْرَاةٌ، وَمِقْلَمَةٌ، وَقَامُوسٌ. وَعَلَى الْمَكْتَبِ دَفْتَرٌ وَوَرَقَةٌ وَمِقَصٌّ. وَفِي الْفَصْلِ مَكْتَبٌ وَكُرْسِيٌّ وَسَبُّورَةٌ وَخَرِيطَةٌ وَطَبَّاشِيرُ. مَا هَذَا؟ هَذَا كِتَابٌ. وَمَا هَذِهِ؟ هَذِهِ مِسْطَرَةٌ. أُحِبُّ أَدَوَاتِي الْمَدْرَسِيَّةَ كَثِيرًا.',
+                        indo: 'Ini tasku yang baru. Di dalam tas ada buku, pulpen, pensil, buku tulis, penggaris, penghapus, rautan, kotak pensil, dan kamus. Di atas meja ada buku catatan, kertas, dan gunting. Di kelas ada meja, kursi, papan tulis, peta, dan kapur tulis. Apa ini? Ini buku. Dan apa ini? Ini penggaris. Aku sangat menyukai perlengkapan sekolahku.'
+                    },
+                    qiraah: {
+                        heading: 'Maharah Qira\'ah — Teks Bacaan Perlengkapan Belajar di Kelas',
+                        arabic: 'فِي الْفَصْلِ السَّابِعِ أَدَوَاتٌ مَدْرَسِيَّةٌ كَثِيرَةٌ وَمُفِيدَةٌ. عَلَى الْمَكْتَبِ كِتَابُ اللُّغَةِ الْعَرَبِيَّةِ وَكُرَّاسَةُ التَّمْرِينَاتِ. وَفِي الْمِقْلَمَةِ قَلَمُ حِبْرٍ وَقَلَمُ رَصَاصٍ وَمِمْحَاةٌ وَمِبْرَاةٌ. الطَّالِبُ يَضَعُ الْكِتَابَ وَالْقَامُوسَ فِي الْحَقِيبَةِ قَبْلَ الذَّهَابِ إِلَى الْمَدْرَسَةِ. الْأَدَوَاتُ الْمَدْرَسِيَّةُ تُسَاعِدُنَا عَلَى الْقِرَاءَةِ وَالْكِتَابَةِ وَالْحِفْظِ.',
+                        indo: 'Di kelas tujuh terdapat perlengkapan sekolah yang banyak dan bermanfaat. Di atas meja ada buku Bahasa Arab dan buku latihan. Di dalam kotak pensil ada pulpen tinta, pensil, penghapus, dan rautan. Siswa meletakkan buku dan kamus ke dalam tas sebelum berangkat ke madrasah. Perlengkapan sekolah membantu kita membaca, menulis, dan menghafal.'
+                    },
+                    hiwar: {
+                        heading: 'Maharah Hiwar — Percakapan Menanyakan & Menyebutkan Alat Sekolah',
+                        arabic: 'عُمَرُ: يَا مَرْيَمُ، مَا هَذَا الَّذِي فِي يَدِكَ؟\nمَرْيَمُ: هَذَا قَلَمُ رَصَاصٍ جَدِيدٌ. وَمَا هَذِهِ الَّتِي عَلَى الْمَكْتَبِ؟\nعُمَرُ: هَذِهِ مِسْطَرَةٌ وَتِلْكَ مِمْحَاةٌ.\nمَرْيَمُ: هَلْ مَعَكَ قَامُوسٌ يَا عُمَرُ؟\nعُمَرُ: نَعَمْ، هَذَا قَامُوسِي فِي الْحَقِيبَةِ. وَهَلْ مَعَكِ كُرَّاسَةٌ؟\nمَرْيَمُ: نَعَمْ، هَذِهِ كُرَّاسَتِي لِكِتَابَةِ الدَّرْسِ.',
+                        indo: 'Umar: Wahai Maryam, apa ini yang ada di tanganmu? | Maryam: Ini pensil baru. Dan apa ini yang di atas meja? | Umar: Ini penggaris dan itu penghapus. | Maryam: Apakah kamu membawa kamus wahai Umar? | Umar: Ya, ini kamusku di dalam tas. Dan apakah kamu membawa buku tulis? | Maryam: Ya, ini buku tulisku untuk menulis pelajaran.'
+                    },
+                    kitabah: {
+                        heading: 'Maharah Kitabah — Latihan Menulis Isim Isyarah & Mufrodat Alat Sekolah',
+                        arabic: '١. هَذَا ... (كِتَابٌ / قَلَمٌ / مَكْتَبٌ)\n٢. هَذِهِ ... (مِسْطَرَةٌ / حَقِيبَةٌ / سَبُّورَةٌ)\n٣. ذَلِكَ ... وَتِلْكَ ...\n٤. أَكْتُبُ الْوَاجِبَ فِي الْكُرَّاسَةِ بِالْقَلَمِ.',
+                        indo: '1. Ini ... (buku/pulpen/meja). | 2. Ini ... (penggaris/tas/papan tulis). | 3. Itu (lk) ... dan itu (pr) .... | 4. Aku menulis tugas di buku tulis dengan pulpen.'
+                    }
+                }
+            },
+            marafiq: {
+                title: 'Tema 3: الْمَرَافِقُ الْمَدْرَسِيَّةُ (Al-Marafiqul Madrasah — Fasilitas Madrasah)',
+                mufrodat: [
+                    { ar: 'فَصْلٌ', id: 'Ruang kelas' },
+                    { ar: 'مَكْتَبَةٌ', id: 'Perpustakaan' },
+                    { ar: 'مَسْجِدٌ', id: 'Masjid' },
+                    { ar: 'مُصَلًّى', id: 'Mushalla' },
+                    { ar: 'مَقْصَفٌ', id: 'Kantin' },
+                    { ar: 'مَيْدَانٌ', id: 'Lapangan' },
+                    { ar: 'مَرْحَاضٌ', id: 'Toilet / Kamar mandi' },
+                    { ar: 'مَعْمَلٌ', id: 'Laboratorium' },
+                    { ar: 'غُرْفَةُ الْمُدِيرِ', id: 'Ruang kepala madrasah' },
+                    { ar: 'غُرْفَةُ الْمُعَلِّمِينَ', id: 'Ruang guru' },
+                    { ar: 'غُرْفَةُ الصِّحَّةِ', id: 'Ruang UKS' },
+                    { ar: 'حَدِيقَةٌ', id: 'Taman' },
+                    { ar: 'بَابٌ', id: 'Pintu' },
+                    { ar: 'نَافِذَةٌ', id: 'Jendela' },
+                    { ar: 'سَاحَةٌ', id: 'Halaman' },
+                    { ar: 'أَمَامَ', id: 'Di depan' },
+                    { ar: 'وَرَاءَ / خَلْفَ', id: 'Di belakang' },
+                    { ar: 'بِجَانِبِ', id: 'Di samping' },
+                    { ar: 'أَيْنَ؟', id: 'Di mana?' },
+                    { ar: 'نَظِيفٌ', id: 'Bersih' },
+                    { ar: 'وَاسِعٌ', id: 'Luas' },
+                    { ar: 'كَبِيرٌ', id: 'Besar' },
+                    { ar: 'جَمِيلٌ', id: 'Indah' },
+                    { ar: 'مُرَتَّبٌ', id: 'Rapi' }
+                ],
+                aspects: {
+                    istima: {
+                        label: 'Istima\' (Menyimak)',
+                        items: [
+                            'Ketepatan mencocokkan gambar fasilitas madrasah (فَصْلٌ، مَكْتَبَةٌ، مَسْجِدٌ، مَقْصَفٌ) dan kata/kalimat yang disimak.',
+                            'Ketepatan penulisan kata atau kalimat Bahasa Arab yang benar berdasarkan teks simakan lokasi/fasilitas.'
+                        ]
+                    },
+                    qiraah: {
+                        label: 'Qira\'ah (Membaca)',
+                        items: [
+                            'Ketepatan membaca teks deskriptif tentang fasilitas dan letak ruangan madrasah.',
+                            'Ketepatan memahami kata keterangan tempat/arah (أَمَامَ، وَرَاءَ، فِي، بِجَانِبِ).'
+                        ]
+                    },
+                    hiwar: {
+                        label: 'Hiwar (Berbicara)',
+                        items: [
+                            'Ketepatan berdialog menanyakan lokasi fasilitas menggunakan أَيْنَ dan menjawabnya.',
+                            'Kejelasan intonasi dan ketepatan susunan kalimat sederhana saat tanya-jawab.'
+                        ]
+                    },
+                    kitabah: {
+                        label: 'Kitabah (Menulis)',
+                        items: [
+                            'Ketepatan penulisan kata atau kalimat Bahasa Arab tentang fasilitas & kondisi madrasah.',
+                            'Ketepatan menyusun mubtada\' + khabar / keterangan tempat dengan kaidah yang benar.'
+                        ]
+                    },
+                    kelompok: {
+                        label: 'Tugas Kelompok',
+                        items: [
+                            'Kerja sama kelompok dalam menyusun denah/peta fasilitas madrasah berlabel Arab.',
+                            'Ketepatan menjelaskan letak fasilitas madrasah secara lisan maupun tulisan.'
+                        ]
+                    }
+                },
+                grammarTitle: 'Kaidah Bahasa Arab: Mubtada\' & Khabar serta Dzaraf Makan / Harf Jar (فِي / عَلَى / أَمَامَ / وَرَاءَ)',
+                grammarNotes: [
+                    'Susunan <strong>Mubtada\' + Khabar</strong> harus sesuai jenisnya (<em>mudzakkar</em> dengan <em>mudzakkar</em>, <em>muannats</em> dengan <em>muannats</em>).',
+                    'Kata keterangan tempat/arah: <strong>فِي</strong> (di dalam), <strong>أَمَامَ</strong> (di depan), <strong>وَرَاءَ</strong> (di belakang), <strong>بِجَانِبِ</strong> (di samping).'
+                ],
+                maharah: {
+                    istima: {
+                        heading: 'Maharah Istima\' — Teks Simakan Lengkap (24 Mufrodat Fasilitas Madrasah)',
+                        arabic: 'مَدْرَسَتُنَا الْمُتَوَسِّطَةُ الْإِسْلَامِيَّةُ الْحُكُومِيَّةُ ٣ غُورُونْتَالُو وَاسِعَةٌ وَجَمِيلَةٌ. فِيهَا فَصْلٌ نَظِيفٌ، وَمَكْتَبَةٌ كَبِيرَةٌ، وَمَسْجِدٌ مُبَارَكٌ، وَمَقْصَفٌ مُرَتَّبٌ، وَمَيْدَانٌ لِلرِّيَاضَةِ، وَمَعْمَلٌ، وَغُرْفَةُ الْمُدِيرِ، وَغُرْفَةُ الْمُعَلِّمِينَ، وَغُرْفَةُ الصِّحَّةِ، وَحَدِيقَةٌ خَضْرَاءُ، وَمَرْحَاضٌ نَظِيفٌ. الْمَكْتَبَةُ أَمَامَ الْفَصْلِ، وَالْمَسْجِدُ بِجَانِبِ الْمَيْدَانِ، وَالْمَقْصَفُ وَرَاءَ الْفَصْلِ. أَيْنَ الْمَكْتَبَةُ؟ هِيَ أَمَامَ الْفَصْلِ.',
+                        indo: 'Madrasah tsanawiyah negeri 3 Gorontalo kami luas dan indah. Di dalamnya ada ruang kelas yang bersih, perpustakaan besar, masjid yang penuh berkah, kantin yang rapi, lapangan olahraga, laboratorium, ruang kepala madrasah, ruang guru, ruang UKS, taman hijau, dan toilet yang bersih. Perpustakaan di depan kelas, masjid di samping lapangan, dan kantin di belakang kelas. Di mana perpustakaan? Ia di depan kelas.'
+                    },
+                    qiraah: {
+                        heading: 'Maharah Qira\'ah — Teks Bacaan Lingkungan & Fasilitas Madrasah',
+                        arabic: 'تَهْتَمُّ مَدْرَسَتُنَا بِنَظَافَةِ الْمَرَافِقِ الْمَدْرَسِيَّةِ كُلَّ يَوْمٍ. فِي الْمَكْتَبَةِ كُتُبٌ كَثِيرَةٌ يَقْرَؤُهَا الطُّلَّابُ وَالطَّالِبَاتُ فِي وَقْتِ الِاسْتِرَاحَةِ. وَفِي الْمَيْدَانِ يَلْعَبُ الطُّلَّابُ بِانْتِظَامٍ. أَمَّا الْمَقْصَفُ فَهُوَ نَظِيفٌ وَيَبِيعُ الطَّعَامَ الْحَلَالَ وَالصِّحِّيَّ. وَالْمَسْجِدُ أَمَامَ الْحَدِيقَةِ، يُصَلِّي فِيهِ الْمُدَرِّسُونَ وَالتَّلَامِيذُ صَلَاةَ الظُّهْرِ جَمَاعَةً.',
+                        indo: 'Madrasah kami memperhatikan kebersihan fasilitas madrasah setiap hari. Di perpustakaan ada banyak buku yang dibaca siswa dan siswi saat waktu istirahat. Di lapangan siswa bermain dengan tertib. Adapun kantin bersih dan menjual makanan halal serta sehat. Masjid di depan taman, tempat para guru dan murid melaksanakan salat Dzuhur berjamaah.'
+                    },
+                    hiwar: {
+                        heading: 'Maharah Hiwar — Percakapan Menanyakan Lokasi Fasilitas Madrasah',
+                        arabic: 'نَادِرُ: أَيْنَ الْمَكْتَبَةُ يَا حَلِيمَةُ؟\nحَلِيمَةُ: الْمَكْتَبَةُ أَمَامَ الْفَصْلِ، بِجَانِبِ غُرْفَةِ الْمُعَلِّمِينَ.\nنَادِرُ: وَأَيْنَ الْمَقْصَفُ؟\nحَلِيمَةُ: الْمَقْصَفُ وَرَاءَ الْفَصْلِ، قَرِيبٌ مِنَ الْحَدِيقَةِ.\nنَادِرُ: هَلِ الْمَسْجِدُ وَاسِعٌ؟\nحَلِيمَةُ: نَعَمْ، الْمَسْجِدُ وَاسِعٌ وَنَظِيفٌ. هَيَّا نَذْهَبُ إِلَى الْمَكْتَبَةِ لِنَقْرَأَ الْكُتُبَ.',
+                        indo: 'Nadir: Di mana perpustakaan wahai Halimah? | Halimah: Perpustakaan di depan kelas, di samping ruang guru. | Nadir: Dan di mana kantin? | Halimah: Kantin di belakang kelas, dekat dari taman. | Nadir: Apakah masjidnya luas? | Halimah: Ya, masjidnya luas dan bersih. Ayo kita pergi ke perpustakaan untuk membaca buku.'
+                    },
+                    kitabah: {
+                        heading: 'Maharah Kitabah — Latihan Menyusun Kalimat Fasilitas & Lokasi',
+                        arabic: '١. الْفَصْلُ ... (نَظِيفٌ / وَاسِعٌ)\n٢. الْمَكْتَبَةُ ... (كَبِيرَةٌ / أَمَامَ الْفَصْلِ)\n٣. الْمَسْجِدُ ... الْحَدِيقَةِ.\n٤. أَيْنَ الْمَقْصَفُ؟ الْمَقْصَفُ ...',
+                        indo: '1. Ruang kelas itu ... (bersih/luas). | 2. Perpustakaan itu ... (besar/di depan kelas). | 3. Masjid itu ... taman. | 4. Di mana kantin? Kantin itu ....'
+                    }
+                }
+            }
+        };
+
+        const EXERCISE_BANK = {
+            taaruf: {
+                istima: [
+                    { q: 'Kata sapaan perkenalan yang tepat untuk menyapa teman adalah ...', opts: ['أَهْلًا وَسَهْلًا', 'شُكْرًا كَثِيرًا', 'مَعَ السَّلَامَةِ', 'صَبَاحُ النُّورِ'], ans: 0 },
+                    { q: 'Ungkapan "اِسْمِي أَحْمَدُ" artinya ...', opts: ['Namaku Ahmad', 'Itu rumah Ahmad', 'Ini guru Ahmad', 'Aku dari Gorontalo'], ans: 0 },
+                    { q: 'Kata ganti "أَنَا" berarti ...', opts: ['Saya / Aku', 'Dia laki-laki', 'Kamu perempuan', 'Mereka'], ans: 0 },
+                    { q: 'Kata "صَدِيقِي" berarti ...', opts: ['Temanku', 'Guruku', 'Sekolahku', 'Bukuku'], ans: 0 }
+                ],
+                qiraah: [
+                    { q: 'Ungkapan "أَنَا طَالِبَةٌ" digunakan oleh ...', opts: ['Siswi perempuan', 'Siswa laki-laki', 'Kepala madrasah', 'Penjaga sekolah'], ans: 0 },
+                    { q: 'Kata "الْفَصْلُ السَّابِعُ" merujuk pada ...', opts: ['Kelas tujuh (7)', 'Kelas delapan (8)', 'Kelas sembilan (9)', 'Perpustakaan'], ans: 0 },
+                    { q: 'Lawannya "قَرِيبٌ" (dekat) adalah ...', opts: ['بَعِيدٌ (jauh)', 'كَبِيرٌ (besar)', 'جَدِيدٌ (baru)', 'جَمِيلٌ (indah)'], ans: 0 },
+                    { q: 'Kalimat "بَيْتِي قَرِيبٌ" artinya ...', opts: ['Rumahku dekat', 'Kelasku luas', 'Tasnya baru', 'Bukunya tebal'], ans: 0 }
+                ],
+                hiwar: [
+                    { q: 'Pertanyaan "مَا اسْمُكَ؟" ditujukan kepada ...', opts: ['Laki-laki', 'Perempuan', 'Banyak benda', 'Tempat'], ans: 0 },
+                    { q: 'Pertanyaan "مَا اسْمُكِ؟" ditujukan kepada ...', opts: ['Perempuan', 'Laki-laki', 'Benda mati', 'Angka'], ans: 0 },
+                    { q: 'Pertanyaan "مِنْ أَيْنَ أَنْتَ؟" menanyakan ...', opts: ['Asal daerah/tempat', 'Nama lengkap', 'Umur siswa', 'Jam pelajaran'], ans: 0 },
+                    { q: 'Jawaban tepat untuk "كَيْفَ حَالُكَ؟" adalah ...', opts: ['بِخَيْرٍ وَالْحَمْدُ لِلَّهِ', 'اِسْمِي حَسَنٌ', 'فِي الْمَكْتَبَةِ', 'نَعَمْ، هَذَا كِتَابٌ'], ans: 0 }
+                ],
+                kitabah: [
+                    { q: 'Dhamir munfashil untuk "dia laki-laki" adalah ...', opts: ['هُوَ', 'هِيَ', 'أَنَا', 'أَنْتَ'], ans: 0 },
+                    { q: 'Dhamir munfashil untuk "dia perempuan" adalah ...', opts: ['هِيَ', 'هُوَ', 'أَنْتَ', 'نَحْنُ'], ans: 0 },
+                    { q: 'Susunan tepat "saya siswa di MTsN 3" diawali dengan ...', opts: ['أَنَا طَالِبٌ ...', 'هِيَ مَكْتَبَةٌ ...', 'تِلْكَ مِسْطَرَةٌ ...', 'أَيْنَ الْفَصْلُ ...'], ans: 0 }
+                ]
+            },
+            adawat: {
+                istima: [
+                    { q: 'Kosakata "كِتَابٌ" dalam bahasa Indonesia berarti ...', opts: ['Buku', 'Penggaris', 'Penghapus', 'Papan tulis'], ans: 0 },
+                    { q: 'Kosakata "مِسْطَرَةٌ" berarti ...', opts: ['Penggaris', 'Pulpen', 'Meja', 'Kursi'], ans: 0 },
+                    { q: 'Kosakata "حَقِيبَةٌ" berarti ...', opts: ['Tas', 'Buku tulis', 'Jendela', 'Pintu'], ans: 0 },
+                    { q: 'Kosakata "قَلَمٌ" berarti ...', opts: ['Pulpen / Pena', 'Kapur', 'Lemari', 'Jam dinding'], ans: 0 }
+                ],
+                qiraah: [
+                    { q: 'Kalimat "الْكِتَابُ عَلَى الْمَكْتَبِ" artinya ...', opts: ['Buku itu di atas meja', 'Tas itu di bawah kursi', 'Pulpen itu di dalam laci', 'Penggaris itu panjang'], ans: 0 },
+                    { q: 'Kata "كُرَّاسَةٌ" berarti ...', opts: ['Buku tulis', 'Peta', 'Kamus', 'Rautan'], ans: 0 },
+                    { q: 'Kata "مِمْحَاةٌ" berarti ...', opts: ['Penghapus', 'Spidol', 'Penggaris', 'Tas'], ans: 0 },
+                    { q: 'Huruf jar "عَلَى" berarti ...', opts: ['Di atas', 'Di dalam', 'Ke', 'Dari'], ans: 0 }
+                ],
+                hiwar: [
+                    { q: 'Pertanyaan "مَا هَذَا؟" untuk benda "كِتَابٌ" dijawab ...', opts: ['هَذَا كِتَابٌ', 'هَذِهِ كِتَابٌ', 'هِيَ كِتَابٌ', 'أَيْنَ كِتَابٌ'], ans: 0 },
+                    { q: 'Pertanyaan "مَا هَذِهِ؟" untuk benda "مِسْطَرَةٌ" dijawab ...', opts: ['هَذِهِ مِسْطَرَةٌ', 'هَذَا مِسْطَرَةٌ', 'هُوَ مِسْطَرَةٌ', 'مَنْ مِسْطَرَةٌ'], ans: 0 },
+                    { q: 'Isim isyarah jauh untuk muannats adalah ...', opts: ['تِلْكَ', 'ذَلِكَ', 'هَذَا', 'أَنَا'], ans: 0 },
+                    { q: 'Isim isyarah jauh untuk mudzakkar adalah ...', opts: ['ذَلِكَ', 'تِلْكَ', 'هَذِهِ', 'هِيَ'], ans: 0 }
+                ],
+                kitabah: [
+                    { q: 'Ciri umum isim muannats pada kosakata sekolah adalah berakhiran ...', opts: ['Ta marbuthah (ة)', 'Huruf jim (ج)', 'Huruf dal (د)', 'Huruf sin (س)'], ans: 0 },
+                    { q: 'Pasangan isim isyarah yang benar untuk "حَقِيبَةٌ" adalah ...', opts: ['هَذِهِ حَقِيبَةٌ', 'هَذَا حَقِيبَةٌ', 'هُوَ حَقِيبَةٌ', 'أَنْتَ حَقِيبَةٌ'], ans: 0 },
+                    { q: 'Pasangan isim isyarah yang benar untuk "مَكْتَبٌ" adalah ...', opts: ['هَذَا مَكْتَبٌ', 'هَذِهِ مَكْتَبٌ', 'هِيَ مَكْتَبٌ', 'أَنْتِ مَكْتَبٌ'], ans: 0 }
+                ]
+            },
+            marafiq: {
+                istima: [
+                    { q: 'Kosakata "مَكْتَبَةٌ" berarti ...', opts: ['Perpustakaan', 'Lapangan', 'Kantin', 'Toilet'], ans: 0 },
+                    { q: 'Kosakata "فَصْلٌ" berarti ...', opts: ['Ruang kelas', 'Masjid', 'Halaman', 'Gerbang'], ans: 0 },
+                    { q: 'Kosakata "مَقْصَفٌ" berarti ...', opts: ['Kantin', 'Perpustakaan', 'Laboratorium', 'UKS'], ans: 0 },
+                    { q: 'Sifat "نَظِيفٌ" berarti ...', opts: ['Bersih', 'Rusak', 'Gelap', 'Sempit'], ans: 0 }
+                ],
+                qiraah: [
+                    { q: 'Kata "أَمَامَ" menunjukkan arah ...', opts: ['Di depan', 'Di belakang', 'Di atas', 'Di bawah'], ans: 0 },
+                    { q: 'Kata "وَرَاءَ" menunjukkan arah ...', opts: ['Di belakang', 'Di depan', 'Di dalam', 'Di luar'], ans: 0 },
+                    { q: 'Kalimat "الْمَسْجِدُ وَرَاءَ الْمَكْتَبِ" artinya ...', opts: ['Masjid di belakang perpustakaan', 'Kelas di depan kantin', 'Kantor di atas masjid', 'Lapangan di samping kelas'], ans: 0 },
+                    { q: 'Kata "وَاسِعٌ" berarti ...', opts: ['Luas', 'Kecil', 'Kotor', 'Lama'], ans: 0 }
+                ],
+                hiwar: [
+                    { q: 'Kata tanya "أَيْنَ" digunakan untuk menanyakan ...', opts: ['Tempat / lokasi', 'Jumlah', 'Sebab', 'Nama orang'], ans: 0 },
+                    { q: 'Jawaban tepat untuk "هَلِ الْمَرْحَاضُ نَظِيفٌ؟" adalah ...', opts: ['نَعَمْ، هُوَ نَظِيفٌ', 'اِسْمِي سَلْمَانُ', 'فِي السَّاعَةِ السَّابِعَةِ', 'هَذَا قَلَمٌ'], ans: 0 },
+                    { q: 'Pertanyaan "أَيْنَ الْفَصْلُ؟" menanyakan ...', opts: ['Di mana ruang kelas?', 'Siapa guru kelas?', 'Berapa jumlah meja?', 'Apa warna papan?'], ans: 0 },
+                    { q: 'Kata "بِجَانِبِ" berarti ...', opts: ['Di samping', 'Di depan', 'Di belakang', 'Di bawah'], ans: 0 }
+                ],
+                kitabah: [
+                    { q: 'Susunan "الْفَصْلُ نَظِيفٌ" terdiri dari ...', opts: ['Mubtada\' + Khabar', 'Fi\'il + Fa\'il', 'Huruf Jar saja', 'Kata tanya'], ans: 0 },
+                    { q: 'Khabar yang sesuai untuk mubtada\' muannats "الْمَكْتَبَةُ" adalah ...', opts: ['كَبِيرَةٌ', 'كَبِيرٌ', 'جَدِيدٌ', 'نَظِيفٌ'], ans: 0 },
+                    { q: 'Kalimat "الْمَسْجِدُ جَمِيلٌ" artinya ...', opts: ['Masjid itu indah', 'Kelas itu sempit', 'Kantin itu jauh', 'Buku itu hilang'], ans: 0 }
+                ]
+            }
+        };
+
+        let currentTheme = 'taaruf';
+        let currentMaharah = 'istima';
+        let currentExamType = 'formatif';
+        let currentAdminRkb = '7A';
+        let currentAdminTheme = 'taaruf';
+        let activeTabName = 'beranda';
+        let activeBankQuestions = [];
+        let audioCtx = null;
+        let spiritInterval = null;
+        let toastTimeout = null;
+
+        function showToast(message) {
+            const toast = document.getElementById('toastNotification');
+            const msgEl = document.getElementById('toastMessage');
+            if (!toast || !msgEl) return;
+            msgEl.textContent = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+            if (toastTimeout) clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        function ensureThemeAspects(row, themeKey) {
+            if (!row.themeAspects) row.themeAspects = {};
+            if (!row.themeAspects[themeKey]) {
+                const base = {
+                    istima: Number(row.istima ?? 85),
+                    qiraah: Number(row.qiraah ?? 85),
+                    hiwar: Number(row.hiwar ?? 85),
+                    kitabah: Number(row.kitabah ?? 85)
+                };
+                row.themeAspects[themeKey] = {
+                    istima: [base.istima, base.istima],
+                    qiraah: [base.qiraah, base.qiraah],
+                    hiwar: [base.hiwar, base.hiwar],
+                    kitabah: [base.kitabah, base.kitabah]
+                };
+            }
+            return row.themeAspects[themeKey];
+        }
+
+        function getMaharahScoreFromAspects(row, themeKey, maharahKey) {
+            const asp = ensureThemeAspects(row, themeKey)[maharahKey] || [85, 85];
+            return Math.round(((Number(asp[0]) || 0) + (Number(asp[1]) || 0)) / 2);
+        }
+
+        function syncRowMaharahScores(row, themeKey) {
+            row.istima = getMaharahScoreFromAspects(row, themeKey, 'istima');
+            row.qiraah = getMaharahScoreFromAspects(row, themeKey, 'qiraah');
+            row.hiwar = getMaharahScoreFromAspects(row, themeKey, 'hiwar');
+            row.kitabah = getMaharahScoreFromAspects(row, themeKey, 'kitabah');
+        }
+
+        function calcAvg(row, themeKey = currentAdminTheme) {
+            syncRowMaharahScores(row, themeKey);
+            const vals = [row.istima, row.qiraah, row.hiwar, row.kitabah, row.kelompok].map(n => Number(n) || 0);
+            return ((vals[0] + vals[1] + vals[2] + vals[3] + vals[4]) / 5).toFixed(1);
+        }
+
+        function calcAllMaharahAvg(row, themeKey = currentAdminTheme) {
+            syncRowMaharahScores(row, themeKey);
+            return (((Number(row.istima) || 0) + (Number(row.qiraah) || 0) + (Number(row.hiwar) || 0) + (Number(row.kitabah) || 0)) / 4).toFixed(1);
+        }
+
+        function changeAdminTheme(themeKey) {
+            currentAdminTheme = THEMES[themeKey] ? themeKey : 'taaruf';
+            renderAssessmentAspects(currentAdminTheme);
+            renderAdminTable(currentAdminRkb);
+        }
+
+        function openBankLatihanFromMateri() {
+            const bTheme = document.getElementById('bankThemeSelect');
+            const bCat = document.getElementById('bankCategorySelect');
+            if (bTheme) bTheme.value = currentTheme;
+            if (bCat) bCat.value = currentMaharah;
+            switchTab('latihan');
+        }
+
+        function switchTab(tabName) {
+            activeTabName = tabName;
+            document.querySelectorAll('.tab-panel').forEach(el => el.classList.remove('active'));
+            const target = document.getElementById('tab-' + tabName);
+            if (target) target.classList.add('active');
+
+            document.querySelectorAll('.nav-tab').forEach(btn => {
+                btn.classList.toggle('opacity-85', btn.id !== 'tabbtn-' + tabName);
+            });
+
+            if (tabName === 'administrasi') {
+                populateAdminQuickSelect();
+                renderAssessmentAspects(currentAdminTheme);
+                renderAdminTable(currentAdminRkb);
+            } else if (tabName === 'beranda') {
+                populateHomeStudentDropdown();
+            } else if (tabName === 'latihan') {
+                renderBankLatihan();
+            } else if (tabName === 'ujian') {
+                populateExamStudentOptions();
+                renderExamHistory();
+            } else if (tabName === 'obrolan') {
+                resetChatUnread();
+                renderChat();
+            }
+        }
+
+        function isChatSoundEnabled() {
+            const raw = safeStorageGet(STORAGE_KEYS.CHAT_SOUND);
+            return raw === null ? true : raw === 'true';
+        }
+
+        function toggleChatSound() {
+            const next = !isChatSoundEnabled();
+            safeStorageSet(STORAGE_KEYS.CHAT_SOUND, String(next));
+            updateChatSoundButton();
+            showToast(next ? 'Suara notifikasi obrolan diaktifkan.' : 'Suara notifikasi obrolan dimatikan.');
+        }
+
+        function updateChatSoundButton() {
+            const btn = document.getElementById('btnChatSound');
+            if (!btn) return;
+            const enabled = isChatSoundEnabled();
+            btn.innerHTML = enabled
+                ? '<i class="fa-solid fa-bell mr-1"></i> Suara Notif: ON'
+                : '<i class="fa-solid fa-bell-slash mr-1"></i> Suara Notif: OFF';
+        }
+
+        function playChatChime() {
+            if (!isChatSoundEnabled()) return;
+            try {
+                if (!audioCtx) {
+                    const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                    audioCtx = new AudioContextClass();
+                }
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+                const now = audioCtx.currentTime;
+                [659.25, 880].forEach((freq, i) => {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(freq, now + i * 0.12);
+                    gain.gain.setValueAtTime(0.08, now + i * 0.12);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.12 + 0.22);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(now + i * 0.12);
+                    osc.stop(now + i * 0.12 + 0.24);
+                });
+            } catch (e) {}
+        }
+
+        function getChatUnreadCount() {
+            return Number(safeStorageGet(STORAGE_KEYS.CHAT_UNREAD) || 0);
+        }
+
+        function setChatUnreadCount(count) {
+            const safe = Math.max(0, Number(count) || 0);
+            safeStorageSet(STORAGE_KEYS.CHAT_UNREAD, String(safe));
+            const badge = document.getElementById('chatUnreadBadge');
+            if (badge) {
+                badge.textContent = String(safe);
+                badge.classList.toggle('hidden', safe === 0);
+            }
+        }
+
+        function resetChatUnread() {
+            setChatUnreadCount(0);
+        }
+
+        function dismissChatNotifBanner() {
+            document.getElementById('chatNotifBanner')?.classList.add('hidden');
+        }
+
+        function triggerChatNotification(sender, text) {
+            const banner = document.getElementById('chatNotifBanner');
+            const bannerText = document.getElementById('chatNotifBannerText');
+            if (banner && bannerText) {
+                bannerText.textContent = `Pesan baru dari ${sender}: "${text}"`;
+                banner.classList.remove('hidden');
+            }
+            if (activeTabName !== 'obrolan') {
+                setChatUnreadCount(getChatUnreadCount() + 1);
+            }
+            playChatChime();
+            showToast(`Pesan baru dari ${sender}`);
+
+            if ('Notification' in window && Notification.permission === 'granted' && document.hidden) {
+                new Notification(`Obrolan Kelas 7 — ${sender}`, { body: text });
+            }
+        }
+
+        function toggleSpiritSong() {
+            const btn = document.getElementById('btnSpiritSong');
+            if (spiritInterval) {
+                clearInterval(spiritInterval);
+                spiritInterval = null;
+                btn.innerHTML = '<i class="fa-solid fa-play"></i> <span>Putar Lagu Semangat</span>';
+                showToast('Melodi semangat dihentikan.');
+                return;
+            }
+
+            const notes = [523.25, 587.33, 659.25, 783.99, 659.25, 587.33, 523.25, 659.25];
+            let idx = 0;
+            if (!audioCtx) {
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                audioCtx = new AudioContextClass();
+            }
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+
+            const playTone = (freq) => {
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'triangle';
+                osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+                gain.gain.setValueAtTime(0.08, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.35);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + 0.36);
+            };
+
+            playTone(notes[0]);
+            idx = 1;
+            spiritInterval = setInterval(() => {
+                playTone(notes[idx % notes.length]);
+                idx++;
+            }, 420);
+
+            btn.innerHTML = '<i class="fa-solid fa-stop"></i> <span>Hentikan Lagu</span>';
+            showToast('Memutar lagu semangat belajar...');
+        }
+
+        function speakArabic(text) {
+            if (!('speechSynthesis' in window)) {
+                showToast('Browser tidak mendukung pembacaan suara otomatis.');
+                return;
+            }
+            window.speechSynthesis.cancel();
+            const utter = new SpeechSynthesisUtterance(text);
+            utter.lang = 'ar-SA';
+            utter.rate = 0.9;
+            window.speechSynthesis.speak(utter);
+            showToast('Membacakan teks Bahasa Arab...');
+        }
+
+        function getActiveShareUrl() {
+            const customUrl = (safeStorageGet(STORAGE_KEYS.PUBLIC_URL) || '').trim();
+            return customUrl || window.location.href;
+        }
+
+        function savePublicUrl() {
+            const val = document.getElementById('publicUrlInput').value.trim();
+            safeStorageSet(STORAGE_KEYS.PUBLIC_URL, val);
+            renderQRCode();
+            showToast('Tautan publik & QR Code diperbarui.');
+        }
+
+        function renderQRCode() {
+            const box = document.getElementById('qrcodeBox');
+            const label = document.getElementById('activeShareUrlLabel');
+            const url = getActiveShareUrl();
+            if (!box || !label) return;
+            box.innerHTML = '';
+            label.textContent = 'Aktif: ' + url;
+            if (typeof QRCode !== 'undefined') {
+                new QRCode(box, {
+                    text: url,
+                    width: 145,
+                    height: 145,
+                    colorDark: '#005437',
+                    colorLight: '#ffffff'
+                });
+            }
+        }
+
+        function shareViaWhatsApp() {
+            const url = getActiveShareUrl();
+            const msg = encodeURIComponent(
+                `Assalamu'alaikum. Akses Aplikasi Manajemen Wali Kelas 7A & Pembelajaran Bahasa Arab Kelas 7 (MTsN 3 Kab. Gorontalo) — Pengampu: Abdul Waris Mobonggi, S.Pd.I.:\n${url}`
+            );
+            window.open(`https://wa.me/?text=${msg}`, '_blank');
+        }
+
+        function copyAppLink() {
+            const url = getActiveShareUrl();
+            navigator.clipboard?.writeText(url).then(() => {
+                showToast('Tautan berhasil disalin ke clipboard.');
+            }).catch(() => {
+                showToast('Tautan: ' + url);
+            });
+        }
+
+        function fillStudentSelect(selectEl, rkb, placeholderText) {
+            if (!selectEl) return;
+            const canonicalList = getCanonicalRkbList(rkb);
+            const storedForRkb = sortStudentsAlphabetically(
+                getMasterStudents().filter(s => s.rkb === rkb)
+            );
+            const finalList = storedForRkb.length >= canonicalList.length && storedForRkb.length > 0
+                ? storedForRkb
+                : canonicalList;
+
+            selectEl.innerHTML = `<option value="">${placeholderText}</option>` +
+                finalList.map(s => {
+                    const safeName = String(s.name).replace(/"/g, '&quot;');
+                    return `<option value="${safeName}">${s.name}</option>`;
+                }).join('');
+        }
+
+        function populateHomeStudentDropdown() {
+            const rkb = document.getElementById('homeRkbSelect')?.value || '7A';
+            const sel = document.getElementById('homeQuickNameSelect');
+            fillStudentSelect(sel, rkb, `-- Pilihan Cepat Nama Siswa (${rkb}) --`);
+        }
+
+        function handleHomeQuickNameChange() {
+            const val = document.getElementById('homeQuickNameSelect')?.value || '';
+            if (val) {
+                const input = document.getElementById('homeManualNameInput');
+                if (input) input.value = val;
+            }
+        }
+
+        function addStudentToRkb(rkb, name) {
+            const cleanName = (name || '').trim();
+            if (!cleanName) {
+                showToast('Silakan pilih atau ketik nama siswa terlebih dahulu.');
+                return false;
+            }
+
+            const master = getMasterStudents();
+            if (!master.some(s => s.name.toLowerCase() === cleanName.toLowerCase() && s.rkb === rkb)) {
+                master.push({ id: 's-' + Date.now(), name: cleanName, rkb });
+                saveMasterStudents(master);
+            }
+
+            const all = getAdminRecordsAll();
+            if (!all[rkb]) all[rkb] = [];
+            const existsInTable = all[rkb].some(row => row.name.toLowerCase() === cleanName.toLowerCase());
+            if (!existsInTable) {
+                all[rkb].push({
+                    id: Date.now() + Math.floor(Math.random() * 1000),
+                    name: cleanName,
+                    hadir: 'Hadir',
+                    istima: 85,
+                    qiraah: 85,
+                    hiwar: 85,
+                    kitabah: 85,
+                    kelompok: 88
+                });
+                all[rkb] = sortStudentsAlphabetically(all[rkb]);
+                saveAdminRecordsAll(all);
+            }
+
+            populateHomeStudentDropdown();
+            populateAdminQuickSelect();
+            populateExamStudentOptions();
+            if (currentAdminRkb === rkb) {
+                renderAdminTable(rkb);
+            }
+            return true;
+        }
+
+        function addStudentFromHome() {
+            const rkb = document.getElementById('homeRkbSelect')?.value || '7A';
+            const name = document.getElementById('homeManualNameInput')?.value || document.getElementById('homeQuickNameSelect')?.value || '';
+            if (!addStudentToRkb(rkb, name)) return;
+
+            const preview = document.getElementById('homeSelectedStudentPreview');
+            if (preview) {
+                document.getElementById('homeSelectedStudentText').textContent = `Nama siswa "${name.trim()}" aktif untuk RKB ${rkb}.`;
+                preview.classList.remove('hidden');
+            }
+            if (document.getElementById('homeManualNameInput')) {
+                document.getElementById('homeManualNameInput').value = '';
+            }
+            showToast(`"${name.trim()}" ditambahkan ke RKB ${rkb}.`);
+        }
+
+        function changeAdminRkb(rkb) {
+            currentAdminRkb = rkb;
+            const heading = document.getElementById('adminHeading');
+            if (heading) heading.textContent = `Rekap Hadir & Nilai — RKB ${rkb}`;
+            const printLbl = document.getElementById('printDateLabel');
+            if (printLbl) printLbl.innerHTML = `Gorontalo<br>Wali Kelas / Guru Bahasa Arab (RKB ${rkb})`;
+            const activeTheme = document.getElementById('adminThemeSelect')?.value || currentAdminTheme || 'taaruf';
+            currentAdminTheme = activeTheme;
+            renderAssessmentAspects(activeTheme);
+            populateAdminQuickSelect();
+            renderAdminTable(rkb);
+        }
+
+        function renderAssessmentAspects(themeKey) {
+            const key = THEMES[themeKey] ? themeKey : 'taaruf';
+            const themeObj = THEMES[key];
+            const box = document.getElementById('assessmentAspectsBox');
+            if (!box || !themeObj || !themeObj.aspects) return;
+
+            const maharahOrder = ['istima', 'qiraah', 'hiwar', 'kitabah'];
+            const aspectCards = maharahOrder.map((mKey, idx) => {
+                const asp = themeObj.aspects[mKey];
+                return `
+                    <div class="p-3.5 rounded-xl bg-white border border-slate-200/90 shadow-2xs space-y-1.5">
+                        <p class="text-xs sm:text-sm font-extrabold text-teal-900 flex items-center gap-1.5">
+                            <span class="w-5 h-5 rounded-full bg-teal-700 text-white text-[11px] inline-flex items-center justify-center">${idx + 1}</span>
+                            ${asp.label} — 2 Aspek Penilaian
+                        </p>
+                        <ul class="text-xs text-slate-700 space-y-1 list-disc list-inside">
+                            <li><strong>Aspek 1:</strong> ${asp.items[0]}</li>
+                            <li><strong>Aspek 2:</strong> ${asp.items[1]}</li>
+                        </ul>
+                    </div>
+                `;
+            });
+
+            const kelAsp = themeObj.aspects.kelompok;
+            if (kelAsp) {
+                aspectCards.push(`
+                    <div class="p-3.5 rounded-xl bg-white border border-slate-200/90 shadow-2xs space-y-1.5">
+                        <p class="text-xs sm:text-sm font-extrabold text-indigo-900 flex items-center gap-1.5">
+                            <span class="w-5 h-5 rounded-full bg-indigo-700 text-white text-[11px] inline-flex items-center justify-center">5</span>
+                            ${kelAsp.label}
+                        </p>
+                        <ul class="text-xs text-slate-700 space-y-1 list-disc list-inside">
+                            ${kelAsp.items.map(it => `<li>${it}</li>`).join('')}
+                        </ul>
+                    </div>
+                `);
+            }
+
+            box.innerHTML = `
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-teal-200/80 pb-2.5">
+                    <div>
+                        <span class="text-[11px] font-extrabold uppercase tracking-wide text-teal-800 bg-teal-100 px-2.5 py-0.5 rounded-full">
+                            Rincian 2 Aspek per Maharah Sebelum Rekap
+                        </span>
+                        <h3 class="text-sm sm:text-base font-extrabold text-slate-900 mt-1">${themeObj.title}</h3>
+                    </div>
+                    <span class="text-xs text-slate-600 font-medium">Nilai tiap maharah = rata-rata 2 aspek; Rekap Tema = gabungan semua maharah</span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                    ${aspectCards.join('')}
+                </div>
+            `;
+        }
+
+        function renderThemeRecapSummary(rkb, themeKey, rows) {
+            const box = document.getElementById('themeRecapSummaryBox');
+            if (!box) return;
+            const themeTitle = THEMES[themeKey]?.title || themeKey;
+
+            if (!rows.length) {
+                box.innerHTML = `
+                    <div>
+                        <p class="text-[11px] uppercase tracking-wider text-emerald-300 font-bold">Rekap Semua Maharah pada Tema</p>
+                        <p class="text-sm font-extrabold">${themeTitle} — RKB ${rkb}</p>
+                    </div>
+                    <p class="text-xs text-slate-300">Belum ada data nilai siswa untuk direkap.</p>
+                `;
+                return;
+            }
+
+            const avgByMaharah = (field) => {
+                const sum = rows.reduce((acc, r) => {
+                    syncRowMaharahScores(r, themeKey);
+                    return acc + (Number(r[field]) || 0);
+                }, 0);
+                return (sum / rows.length).toFixed(1);
+            };
+
+            const avgAllMaharah = (
+                rows.reduce((acc, r) => acc + parseFloat(calcAllMaharahAvg(r, themeKey)), 0) / rows.length
+            ).toFixed(1);
+
+            box.innerHTML = `
+                <div class="space-y-0.5">
+                    <span class="text-[11px] uppercase tracking-wider text-emerald-300 font-extrabold">Rekap Nilai Semua Maharah (1 Tema)</span>
+                    <h4 class="text-sm sm:text-base font-extrabold">${themeTitle} • RKB ${rkb} (${rows.length} Siswa)</h4>
+                </div>
+                <div class="flex flex-wrap items-center gap-2 text-xs">
+                    <span class="px-2.5 py-1.5 rounded-xl bg-white/10 font-bold">Istima': <strong class="text-emerald-300">${avgByMaharah('istima')}</strong></span>
+                    <span class="px-2.5 py-1.5 rounded-xl bg-white/10 font-bold">Qira'ah: <strong class="text-emerald-300">${avgByMaharah('qiraah')}</strong></span>
+                    <span class="px-2.5 py-1.5 rounded-xl bg-white/10 font-bold">Hiwar: <strong class="text-emerald-300">${avgByMaharah('hiwar')}</strong></span>
+                    <span class="px-2.5 py-1.5 rounded-xl bg-white/10 font-bold">Kitabah: <strong class="text-emerald-300">${avgByMaharah('kitabah')}</strong></span>
+                    <span class="px-3 py-1.5 rounded-xl bg-emerald-500 text-slate-950 font-extrabold">Rata-Rata Semua Maharah: ${avgAllMaharah}</span>
+                </div>
+            `;
+        }
+
+        function populateAdminQuickSelect() {
+            const sel = document.getElementById('adminQuickStudentSelect');
+            fillStudentSelect(sel, currentAdminRkb, `-- Pilih Nama Siswa (${currentAdminRkb}) --`);
+        }
+
+        function handleAdminQuickSelect() {
+            const val = document.getElementById('adminQuickStudentSelect')?.value || '';
+            if (val) {
+                const input = document.getElementById('adminNewStudentInput');
+                if (input) input.value = val;
+            }
+        }
+
+        function addStudentFromAdmin() {
+            const name = document.getElementById('adminNewStudentInput')?.value || document.getElementById('adminQuickStudentSelect')?.value || '';
+            if (!addStudentToRkb(currentAdminRkb, name)) return;
+            if (document.getElementById('adminNewStudentInput')) {
+                document.getElementById('adminNewStudentInput').value = '';
+            }
+            renderAdminTable(currentAdminRkb);
+            showToast(`"${name.trim()}" masuk ke tabel RKB ${currentAdminRkb}.`);
+        }
+
+        function renderAdminTable(rkb) {
+            const tbody = document.getElementById('adminTableBody');
+            if (!tbody) return;
+            const allRecords = getAdminRecordsAll();
+            const canonicalList = getCanonicalRkbList(rkb);
+            let rows = sortStudentsAlphabetically(allRecords[rkb] || []);
+
+            if (rows.length < canonicalList.length && canonicalList.length > 0) {
+                rows = canonicalList.map((s, i) => ({
+                    id: Date.now() + i + Math.random(),
+                    name: s.name,
+                    hadir: 'Hadir',
+                    istima: 85,
+                    qiraah: 85,
+                    hiwar: 85,
+                    kitabah: 85,
+                    kelompok: 88
+                }));
+                allRecords[rkb] = rows;
+                saveAdminRecordsAll(allRecords);
+            }
+
+            const themeKey = currentAdminTheme || 'taaruf';
+            const themeObj = THEMES[themeKey] || THEMES.taaruf;
+
+            renderThemeRecapSummary(rkb, themeKey, rows);
+
+            if (!rows.length) {
+                tbody.innerHTML = `
+                    <tr>
+                        <td colspan="10" class="p-6 text-center text-xs sm:text-sm text-slate-500">
+                            Belum ada siswa di tabel RKB ${rkb}. Tambahkan melalui pilihan nama atau input di atas.
+                        </td>
+                    </tr>`;
+                return;
+            }
+
+            const maharahKeys = ['istima', 'qiraah', 'hiwar', 'kitabah'];
+
+            tbody.innerHTML = rows.map((row, idx) => {
+                const aspMap = ensureThemeAspects(row, themeKey);
+                syncRowMaharahScores(row, themeKey);
+
+                const maharahCells = maharahKeys.map(mKey => {
+                    const pair = aspMap[mKey];
+                    const labels = themeObj.aspects?.[mKey]?.items || ['Aspek 1', 'Aspek 2'];
+                    const scoreVal = row[mKey];
+                    return `
+                        <td class="p-2.5 text-center align-top bg-slate-50/50">
+                            <div class="font-extrabold text-teal-900 text-sm mb-1.5">${scoreVal}</div>
+                            <div class="space-y-1 text-left">
+                                <label class="block text-[10px] text-slate-600" title="${labels[0]}">
+                                    A1:
+                                    <input type="number" min="0" max="100" value="${pair[0]}"
+                                        onchange="updateMaharahAspect('${rkb}', ${row.id}, '${themeKey}', '${mKey}', 0, this.value)"
+                                        class="w-14 px-1.5 py-0.5 rounded border border-slate-300 text-center text-xs font-bold bg-white ml-0.5">
+                                </label>
+                                <label class="block text-[10px] text-slate-600" title="${labels[1]}">
+                                    A2:
+                                    <input type="number" min="0" max="100" value="${pair[1]}"
+                                        onchange="updateMaharahAspect('${rkb}', ${row.id}, '${themeKey}', '${mKey}', 1, this.value)"
+                                        class="w-14 px-1.5 py-0.5 rounded border border-slate-300 text-center text-xs font-bold bg-white ml-0.5">
+                                </label>
+                            </div>
+                        </td>
+                    `;
+                }).join('');
+
+                return `
+                    <tr class="hover:bg-teal-50/40">
+                        <td class="p-3 text-center font-semibold text-slate-600">${idx + 1}</td>
+                        <td class="p-3 font-bold text-slate-900">${row.name}</td>
+                        <td class="p-3 text-center">
+                            <select onchange="updateStudentField('${rkb}', ${row.id}, 'hadir', this.value)" class="px-2 py-1 rounded-lg border border-slate-300 text-xs font-bold bg-white">
+                                <option value="Hadir" ${row.hadir === 'Hadir' ? 'selected' : ''}>Hadir</option>
+                                <option value="Izin" ${row.hadir === 'Izin' ? 'selected' : ''}>Izin</option>
+                                <option value="Sakit" ${row.hadir === 'Sakit' ? 'selected' : ''}>Sakit</option>
+                                <option value="Alpa" ${row.hadir === 'Alpa' ? 'selected' : ''}>Alpa</option>
+                            </select>
+                        </td>
+                        ${maharahCells}
+                        <td class="p-2.5 text-center align-top">
+                            <input type="number" min="0" max="100" value="${row.kelompok}"
+                                onchange="updateStudentField('${rkb}', ${row.id}, 'kelompok', this.value)"
+                                class="w-16 px-2 py-1 rounded-lg border border-slate-300 text-center text-xs font-bold bg-white">
+                        </td>
+                        <td class="p-3 text-center">
+                            <div class="font-extrabold text-teal-900 text-sm">${calcAllMaharahAvg(row, themeKey)}</div>
+                            <div class="text-[10px] text-slate-500 font-semibold">+Kel: ${calcAvg(row, themeKey)}</div>
+                        </td>
+                        <td class="p-3 text-center no-print">
+                            <button type="button" onclick="deleteStudentFromTable('${rkb}', ${row.id})"
+                                class="px-3 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs shadow transition inline-flex items-center gap-1">
+                                <i class="fa-solid fa-trash-can"></i> Hapus
+                            </button>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function updateMaharahAspect(rkb, id, themeKey, maharahKey, aspectIdx, value) {
+            const all = getAdminRecordsAll();
+            const rows = all[rkb] || [];
+            const target = rows.find(r => r.id === id);
+            if (!target) return;
+            const aspMap = ensureThemeAspects(target, themeKey);
+            aspMap[maharahKey][aspectIdx] = Math.max(0, Math.min(100, Number(value) || 0));
+            syncRowMaharahScores(target, themeKey);
+            saveAdminRecordsAll(all);
+            renderAdminTable(rkb);
+        }
+
+        function updateStudentField(rkb, id, field, value) {
+            const all = getAdminRecordsAll();
+            const rows = all[rkb] || [];
+            const target = rows.find(r => r.id === id);
+            if (!target) return;
+            target[field] = field === 'hadir' ? value : Math.max(0, Math.min(100, Number(value) || 0));
+            saveAdminRecordsAll(all);
+            renderAdminTable(rkb);
+        }
+
+        function deleteStudentFromTable(rkb, id) {
+            const all = getAdminRecordsAll();
+            const rows = all[rkb] || [];
+            const found = rows.find(r => r.id === id);
+            all[rkb] = rows.filter(r => r.id !== id);
+            saveAdminRecordsAll(all);
+            renderAdminTable(rkb);
+            showToast(`"${found ? found.name : 'Siswa'}" dihapus dari tabel RKB ${rkb}.`);
+        }
+
+        function openManageStudentsModal() {
+            const modal = document.getElementById('manageStudentsModal');
+            const listEl = document.getElementById('masterStudentsList');
+            const master = getMasterStudents();
+
+            if (!master.length) {
+                listEl.innerHTML = `<div class="p-4 text-center text-xs text-slate-500">Daftar master siswa kosong.</div>`;
+            } else {
+                listEl.innerHTML = master.map((s, i) => `
+                    <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <span class="text-xs font-bold text-slate-800">${i + 1}. ${s.name} (RKB ${s.rkb})</span>
+                        <button type="button" onclick="deleteMasterStudent('${s.id}')" class="px-2.5 py-1 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold">
+                            <i class="fa-solid fa-trash-can"></i> Hapus
+                        </button>
+                    </div>
+                `).join('');
+            }
+            modal.classList.remove('hidden');
+        }
+
+        function closeManageStudentsModal() {
+            document.getElementById('manageStudentsModal').classList.add('hidden');
+            populateHomeStudentDropdown();
+            populateAdminQuickSelect();
+            populateExamStudentOptions();
+        }
+
+        function deleteMasterStudent(id) {
+            const master = getMasterStudents();
+            const found = master.find(s => String(s.id) === String(id));
+            const updated = master.filter(s => String(s.id) !== String(id));
+            saveMasterStudents(updated);
+            openManageStudentsModal();
+            showToast(`"${found ? found.name : 'Siswa'}" dihapus dari database master.`);
+        }
+
+        function printAdminReport() {
+            switchTab('administrasi');
+            document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('print-active'));
+            document.getElementById('tab-administrasi').classList.add('print-active');
+            renderAdminTable(currentAdminRkb);
+            setTimeout(() => {
+                window.print();
+            }, 250);
+        }
+
+        function selectTheme(themeKey) {
+            currentTheme = themeKey;
+            document.querySelectorAll('.theme-btn').forEach(b => {
+                const active = b.id === 'btnTheme-' + themeKey;
+                b.className = active
+                    ? 'theme-btn px-3.5 py-2 rounded-xl bg-purple-600 text-white text-xs font-bold shadow'
+                    : 'theme-btn px-3.5 py-2 rounded-xl bg-slate-200 text-slate-800 text-xs font-bold hover:bg-slate-300';
+            });
+            renderThemeAndMaharah();
+        }
+
+        function selectMaharah(maharahKey) {
+            currentMaharah = maharahKey;
+            document.querySelectorAll('.maharah-btn').forEach(b => {
+                const active = b.id === 'btnMaharah-' + maharahKey;
+                b.className = active
+                    ? 'maharah-btn px-4 py-2 rounded-xl bg-teal-600 text-white text-xs font-bold shadow'
+                    : 'maharah-btn px-4 py-2 rounded-xl bg-slate-200 text-slate-800 text-xs font-bold hover:bg-slate-300';
+            });
+            renderThemeAndMaharah();
+        }
+
+        function renderThemeAndMaharah() {
+            const t = THEMES[currentTheme] || THEMES.taaruf;
+            const banner = document.getElementById('themeGrammarBanner');
+            if (banner) {
+                const mufrodatList = t.mufrodat || [];
+                const mufrodatBadges = mufrodatList.map((item, idx) => `
+                    <div class="p-2.5 rounded-xl bg-white border border-purple-200 flex items-center justify-between gap-2 shadow-2xs">
+                        <span class="text-[11px] font-extrabold text-purple-700 shrink-0">${idx + 1}.</span>
+                        <span class="arabic-text text-xl font-bold text-slate-900">${item.ar}</span>
+                        <span class="text-xs font-semibold text-slate-700 text-left">${item.id}</span>
+                    </div>
+                `).join('');
+
+                banner.innerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <h3 class="text-base sm:text-lg font-extrabold text-purple-950">${t.title}</h3>
+                        <span class="px-3 py-1 rounded-full bg-purple-600 text-white text-xs font-bold">
+                            Daftar Mufrodat & Istima': ${mufrodatList.length} Kosakata
+                        </span>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
+                        ${mufrodatBadges}
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-white border border-purple-200">
+                        <p class="text-xs sm:text-sm font-bold text-purple-900 mb-1.5">${t.grammarTitle}</p>
+                        <ul class="text-xs sm:text-sm text-slate-700 space-y-1 list-disc list-inside">
+                            ${t.grammarNotes.map(n => `<li>${n}</li>`).join('')}
+                        </ul>
+                    </div>
+                `;
+            }
+
+            const m = t.maharah[currentMaharah];
+            const mBox = document.getElementById('maharahContentBox');
+            if (mBox) {
+                const formattedArabic = String(m.arabic).replace(/\n/g, '<br>');
+                const formattedIndo = String(m.indo).replace(/\n/g, '<br>');
+                mBox.innerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <h4 class="font-extrabold text-slate-900 text-sm sm:text-base">${m.heading}</h4>
+                        <button type="button" onclick="speakArabic('${m.arabic.replace(/\n/g, ' ').replace(/'/g, "\\'")}')" class="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow">
+                            <i class="fa-solid fa-volume-high mr-1"></i> Dengar Audio / Bacakan Teks
+                        </button>
+                    </div>
+                    <p class="arabic-text text-2xl sm:text-3xl font-bold text-slate-900 bg-slate-50 p-4 rounded-xl border border-slate-200">${formattedArabic}</p>
+                    <p class="text-xs sm:text-sm text-slate-700 leading-relaxed"><strong>Terjemah:</strong> ${formattedIndo}</p>
+                `;
+            }
+        }
+
+        function buildBankQuestionsList(themeKey, categoryKey) {
+            const themeBank = EXERCISE_BANK[themeKey] || EXERCISE_BANK.taaruf;
+            const labelMap = {
+                istima: 'Istima\' & Mufrodat',
+                qiraah: 'Qira\'ah',
+                hiwar: 'Hiwar',
+                kitabah: 'Kitabah & Kaidah'
+            };
+
+            const combined = [];
+            if (categoryKey && categoryKey !== 'all') {
+                const list = themeBank[categoryKey] || [];
+                list.forEach((item, i) => {
+                    combined.push({
+                        num: i + 1,
+                        tag: labelMap[categoryKey] || categoryKey,
+                        text: item.q,
+                        opts: item.opts,
+                        ans: item.ans
+                    });
+                });
+                while (combined.length < 15 && list.length > 0) {
+                    const src = list[combined.length % list.length];
+                    combined.push({
+                        num: combined.length + 1,
+                        tag: labelMap[categoryKey] || categoryKey,
+                        text: `(Latihan Lanjutan) ${src.q}`,
+                        opts: src.opts,
+                        ans: src.ans
+                    });
+                }
+            } else {
+                ['istima', 'qiraah', 'hiwar', 'kitabah'].forEach(cat => {
+                    (themeBank[cat] || []).forEach(item => {
+                        combined.push({
+                            num: combined.length + 1,
+                            tag: labelMap[cat] || cat,
+                            text: item.q,
+                            opts: item.opts,
+                            ans: item.ans
+                        });
+                    });
+                });
+            }
+            return combined;
+        }
+
+        function renderBankLatihan() {
+            const themeKey = document.getElementById('bankThemeSelect')?.value || currentTheme || 'taaruf';
+            const catKey = document.getElementById('bankCategorySelect')?.value || 'all';
+            activeBankQuestions = buildBankQuestionsList(themeKey, catKey);
+
+            const banner = document.getElementById('bankSummaryBanner');
+            if (banner) {
+                const tTitle = THEMES[themeKey]?.title || themeKey;
+                banner.innerHTML = `
+                    <div>
+                        <p class="text-xs font-extrabold uppercase text-fuchsia-800">Paket Latihan Aktif</p>
+                        <h3 class="text-sm sm:text-base font-extrabold text-slate-900">${tTitle}</h3>
+                    </div>
+                    <span class="px-3 py-1.5 rounded-xl bg-fuchsia-600 text-white text-xs font-bold">
+                        Total: ${activeBankQuestions.length} Soal Latihan
+                    </span>
+                `;
+            }
+
+            document.getElementById('bankResultBox')?.classList.add('hidden');
+            const container = document.getElementById('bankQuestionsContainer');
+            if (!container) return;
+
+            container.innerHTML = activeBankQuestions.map(q => `
+                <div class="p-4 rounded-2xl bg-white border border-slate-200 space-y-2.5">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-2 py-0.5 rounded bg-fuchsia-100 text-fuchsia-800 text-[11px] font-bold">${q.tag}</span>
+                        <p class="text-xs sm:text-sm font-bold text-slate-900">${q.num}. ${q.text}</p>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        ${q.opts.map((opt, idx) => `
+                            <label class="flex items-center gap-2 text-xs sm:text-sm p-2 rounded-lg border border-slate-100 hover:bg-fuchsia-50/40 cursor-pointer">
+                                <input type="radio" name="bank-q-${q.num}" value="${idx}">
+                                <span class="arabic-text text-lg">${opt}</span>
+                            </label>
+                        `).join('')}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function gradeBankLatihan() {
+            const qs = activeBankQuestions.length ? activeBankQuestions : buildBankQuestionsList('taaruf', 'all');
+            let right = 0;
+            qs.forEach(q => {
+                const checked = document.querySelector(`input[name="bank-q-${q.num}"]:checked`);
+                if (checked && Number(checked.value) === q.ans) right++;
+            });
+            const score = qs.length ? Math.round((right / qs.length) * 100) : 0;
+            const res = document.getElementById('bankResultBox');
+            if (res) {
+                res.textContent = `Skor Bank Latihan: Benar ${right} dari ${qs.length} soal • Nilai: ${score}`;
+                res.classList.remove('hidden');
+            }
+            showToast(`Nilai latihan Anda: ${score} (${right}/${qs.length} benar).`);
+        }
+
+        function resetBankLatihanAnswers() {
+            document.querySelectorAll('#bankQuestionsContainer input[type="radio"]').forEach(r => {
+                r.checked = false;
+            });
+            document.getElementById('bankResultBox')?.classList.add('hidden');
+            showToast('Pilihan latihan direset.');
+        }
+
+        function populateExamStudentOptions() {
+            const rkb = document.getElementById('examRkbSelect')?.value || '7A';
+            const sel = document.getElementById('examQuickStudentSelect');
+            fillStudentSelect(sel, rkb, `-- Pilih Nama Siswa (${rkb}) --`);
+        }
+
+        function handleExamQuickStudent() {
+            const val = document.getElementById('examQuickStudentSelect')?.value || '';
+            if (val) {
+                const input = document.getElementById('examStudentName');
+                if (input) input.value = val;
+            }
+        }
+
+        function getExamHistory() {
+            const raw = safeStorageGet(STORAGE_KEYS.EXAM_HISTORY);
+            if (raw) {
+                try { return JSON.parse(raw); } catch (e) {}
+            }
+            return [];
+        }
+
+        function saveExamHistory(list) {
+            safeStorageSet(STORAGE_KEYS.EXAM_HISTORY, JSON.stringify(list));
+        }
+
+        function renderExamHistory() {
+            const container = document.getElementById('examHistoryList');
+            if (!container) return;
+            const list = getExamHistory();
+            if (!list.length) {
+                container.innerHTML = `<div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-500">Belum ada hasil ujian yang dikirim. Nilai akan tampil di sini setelah klik <strong>Kirim & Hitung Nilai Ujian</strong>.</div>`;
+                return;
+            }
+
+            container.innerHTML = list.map(item => `
+                <div class="p-3.5 rounded-xl bg-white border border-slate-200 flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                        <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-rose-100 text-rose-800 uppercase">${item.type}</span>
+                        <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-slate-100 text-slate-700 ml-1">RKB ${item.rkb}</span>
+                        <span class="text-xs text-slate-500 ml-2">${item.time}</span>
+                        <p class="font-extrabold text-slate-900 text-sm mt-1">${item.name} — Nilai: <span class="text-emerald-700">${item.score}</span> (${item.right}/${item.total} benar)</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="applyExamScoreToAdmin(${item.id})" class="px-3 py-1.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow">
+                            Masukkan ke Rekap RKB ${item.rkb}
+                        </button>
+                        <button type="button" onclick="deleteExamHistoryItem(${item.id})" class="px-2.5 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function applyExamScoreToAdmin(historyId) {
+            const item = getExamHistory().find(h => h.id === historyId);
+            if (!item) return;
+
+            addStudentToRkb(item.rkb, item.name);
+            const all = getAdminRecordsAll();
+            const rows = all[item.rkb] || [];
+            const target = rows.find(r => r.name.toLowerCase() === item.name.toLowerCase());
+            if (target) {
+                if (item.type === 'sumatif') {
+                    target.kitabah = item.score;
+                } else {
+                    target.qiraah = item.score;
+                }
+                saveAdminRecordsAll(all);
+            }
+            changeAdminRkb(item.rkb);
+            switchTab('administrasi');
+            showToast(`Nilai ${item.score} milik ${item.name} dimasukkan ke tabel RKB ${item.rkb}.`);
+        }
+
+        function deleteExamHistoryItem(historyId) {
+            const updated = getExamHistory().filter(h => h.id !== historyId);
+            saveExamHistory(updated);
+            renderExamHistory();
+            showToast('Catatan hasil ujian dihapus.');
+        }
+
+        function clearExamHistory() {
+            safeStorageRemove(STORAGE_KEYS.EXAM_HISTORY);
+            renderExamHistory();
+            showToast('Semua riwayat hasil ujian dibersihkan.');
+        }
+
+        function selectExamType(type) {
+            currentExamType = type;
+            document.querySelectorAll('.exam-btn').forEach(b => {
+                const active = b.id === 'btnExam-' + type;
+                b.className = active
+                    ? 'exam-btn px-4 py-2 rounded-xl bg-rose-600 text-white text-xs sm:text-sm font-bold shadow'
+                    : 'exam-btn px-4 py-2 rounded-xl bg-slate-200 text-slate-800 text-xs sm:text-sm font-bold hover:bg-slate-300';
+            });
+            renderExamQuestions();
+        }
+
+        function getExamQuestions() {
+            const prefix = currentExamType === 'formatif' ? 'Formatif' : 'Sumatif';
+            return [
+                { id: 1, q: `[${prefix}] Arti "هَذَا كِتَابٌ" adalah ...`, opts: ['Ini sebuah buku', 'Itu sebuah pintu', 'Ini sebuah meja', 'Itu sebuah kelas'], ans: 0 },
+                { id: 2, q: `[${prefix}] Kata tanya untuk menanyakan tempat adalah ...`, opts: ['أَيْنَ', 'مَنْ', 'كَمْ', 'لِمَاذَا'], ans: 0 },
+                { id: 3, q: `[${prefix}] Kata ganti "dia perempuan" dalam bahasa Arab adalah ...`, opts: ['هِيَ', 'هُوَ', 'أَنَا', 'نَحْنُ'], ans: 0 },
+                { id: 4, q: `[${prefix}] Arti "الْمَدْرَسَةُ" adalah ...`, opts: ['Sekolah / Madrasah', 'Pasar', 'Rumah sakit', 'Stasiun'], ans: 0 },
+                { id: 5, q: `[${prefix}] Isim isyarah untuk benda muannats dekat adalah ...`, opts: ['هَذِهِ', 'هَذَا', 'ذَلِكَ', 'أُولَئِكَ'], ans: 0 }
+            ];
+        }
+
+        function renderExamQuestions() {
+            const qs = getExamQuestions();
+            document.getElementById('examScoreBox')?.classList.add('hidden');
+            const container = document.getElementById('examQuestionsContainer');
+            if (container) {
+                container.innerHTML = qs.map(item => `
+                    <div class="p-4 rounded-2xl bg-white border border-slate-200 space-y-2">
+                        <p class="text-xs sm:text-sm font-bold text-slate-900">${item.id}. ${item.q}</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            ${item.opts.map((opt, idx) => `
+                                <label class="flex items-center gap-2 text-xs sm:text-sm p-2 rounded-lg border border-slate-100 hover:bg-rose-50/40 cursor-pointer">
+                                    <input type="radio" name="exam-q-${item.id}" value="${idx}">
+                                    <span>${opt}</span>
+                                </label>
+                            `).join('')}
+                        </div>
+                    </div>
+                `).join('');
+            }
+        }
+
+        function submitExam() {
+            const name = document.getElementById('examStudentName')?.value.trim() || 'Peserta Ujian';
+            const rkb = document.getElementById('examRkbSelect')?.value || '7A';
+            const qs = getExamQuestions();
+            let right = 0;
+            qs.forEach(item => {
+                const picked = document.querySelector(`input[name="exam-q-${item.id}"]:checked`);
+                if (picked && Number(picked.value) === item.ans) right++;
+            });
+            const score = Math.round((right / qs.length) * 100);
+            const box = document.getElementById('examScoreBox');
+            if (box) {
+                box.textContent = `${name} (${rkb}) — ${currentExamType.toUpperCase()}: ${score} (${right}/${qs.length} benar)`;
+                box.classList.remove('hidden');
+            }
+
+            const history = getExamHistory();
+            history.unshift({
+                id: Date.now(),
+                name,
+                rkb,
+                type: currentExamType,
+                score,
+                right,
+                total: qs.length,
+                time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+            });
+            saveExamHistory(history);
+            renderExamHistory();
+            showToast(`Nilai ${currentExamType} ${name} (${score}) tersimpan di riwayat ujian.`);
+        }
+
+        function getGroupTasks() {
+            const raw = safeStorageGet(STORAGE_KEYS.GROUP_TASKS);
+            if (raw) {
+                try { return JSON.parse(raw); } catch (e) {}
+            }
+            const def = [
+                { id: 1, rkb: '7A', group: 'Kelompok 1 (At-Ta\'aruf)', members: 'Abd. Hakim Buheli, Abdul Djalil Hinelo, Adelia Wumu', score: 90 }
+            ];
+            safeStorageSet(STORAGE_KEYS.GROUP_TASKS, JSON.stringify(def));
+            return def;
+        }
+
+        function addGroupTask() {
+            const rkb = document.getElementById('groupRkbSelect')?.value || '7A';
+            const group = document.getElementById('groupNameInput')?.value.trim() || '';
+            const members = document.getElementById('groupMembersInput')?.value.trim() || '';
+            const score = Math.max(0, Math.min(100, Number(document.getElementById('groupScoreInput')?.value) || 0));
+            if (!group) {
+                showToast('Isi nama kelompok terlebih dahulu.');
+                return;
+            }
+            const list = getGroupTasks();
+            list.unshift({ id: Date.now(), rkb, group, members: members || '-', score });
+            safeStorageSet(STORAGE_KEYS.GROUP_TASKS, JSON.stringify(list));
+            if (document.getElementById('groupNameInput')) document.getElementById('groupNameInput').value = '';
+            if (document.getElementById('groupMembersInput')) document.getElementById('groupMembersInput').value = '';
+            renderGroupTasks();
+            showToast('Tugas kelompok tersimpan.');
+        }
+
+        function deleteGroupTask(id) {
+            const updated = getGroupTasks().filter(g => g.id !== id);
+            safeStorageSet(STORAGE_KEYS.GROUP_TASKS, JSON.stringify(updated));
+            renderGroupTasks();
+        }
+
+        function renderGroupTasks() {
+            const list = getGroupTasks();
+            const container = document.getElementById('groupTaskList');
+            if (!container) return;
+            container.innerHTML = list.map(g => `
+                <div class="p-4 rounded-2xl bg-white border border-indigo-100 shadow-sm flex items-start justify-between gap-3">
+                    <div>
+                        <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-indigo-100 text-indigo-800">RKB ${g.rkb}</span>
+                        <h4 class="font-extrabold text-slate-900 text-sm sm:text-base mt-1">${g.group}</h4>
+                        <p class="text-xs text-slate-600 mt-0.5">Anggota: ${g.members}</p>
+                        <p class="text-xs font-bold text-emerald-700 mt-1">Nilai Proyek: ${g.score}</p>
+                    </div>
+                    <button type="button" onclick="deleteGroupTask(${g.id})" class="text-rose-600 hover:text-rose-800 text-xs font-bold">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        function getChatMessages() {
+            const raw = safeStorageGet(STORAGE_KEYS.CHAT_MESSAGES);
+            if (raw) {
+                try { return JSON.parse(raw); } catch (e) {}
+            }
+            const def = [
+                { id: 1, sender: 'Abdul Waris Mobonggi, S.Pd.I.', role: 'Guru', text: 'Selamat belajar anak-anak Kelas 7. Silakan bertanya jika ada materi atau kaidah yang belum jelas.', time: '08:00' }
+            ];
+            safeStorageSet(STORAGE_KEYS.CHAT_MESSAGES, JSON.stringify(def));
+            return def;
+        }
+
+        function renderChat() {
+            const msgs = getChatMessages();
+            const box = document.getElementById('chatBox');
+            if (!box) return;
+            box.innerHTML = msgs.map(m => {
+                const isGuru = m.role === 'Guru';
+                return `
+                    <div class="flex flex-col ${isGuru ? 'items-end' : 'items-start'}">
+                        <span class="text-[11px] font-bold text-slate-500 mb-0.5">${m.sender} • ${m.time}</span>
+                        <div class="max-w-[80%] px-3.5 py-2 rounded-2xl text-xs sm:text-sm ${isGuru ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-800'}">
+                            ${m.text}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+            box.scrollTop = box.scrollHeight;
+        }
+
+        function sendChat(e) {
+            e.preventDefault();
+            if ('Notification' in window && Notification.permission === 'default') {
+                Notification.requestPermission().catch(() => {});
+            }
+            const input = document.getElementById('chatInput');
+            const text = input?.value.trim() || '';
+            if (!text) return;
+            const role = document.querySelector('input[name="chatRole"]:checked')?.value || 'Guru';
+            const sender = role === 'Guru' ? 'Abdul Waris Mobonggi, S.Pd.I.' : 'Siswa Kelas 7';
+            const time = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+            const msgs = getChatMessages();
+            msgs.push({ id: Date.now(), sender, role, text, time });
+            safeStorageSet(STORAGE_KEYS.CHAT_MESSAGES, JSON.stringify(msgs));
+            if (input) input.value = '';
+            renderChat();
+            triggerChatNotification(sender, text);
+        }
+
+        function clearChat() {
+            safeStorageRemove(STORAGE_KEYS.CHAT_MESSAGES);
+            resetChatUnread();
+            dismissChatNotifBanner();
+            renderChat();
+            showToast('Riwayat obrolan dibersihkan.');
+        }
+
+        function initApp() {
+            const savedUrl = safeStorageGet(STORAGE_KEYS.PUBLIC_URL) || '';
+            const urlInput = document.getElementById('publicUrlInput');
+            if (urlInput) urlInput.value = savedUrl;
+            updateChatSoundButton();
+            setChatUnreadCount(getChatUnreadCount());
+            renderQRCode();
+            populateHomeStudentDropdown();
+            populateAdminQuickSelect();
+            populateExamStudentOptions();
+            renderAssessmentAspects(document.getElementById('adminThemeSelect')?.value || currentTheme);
+            renderAdminTable(currentAdminRkb);
+            renderThemeAndMaharah();
+            renderBankLatihan();
+            renderExamQuestions();
+            renderExamHistory();
+            renderGroupTasks();
+            renderChat();
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initApp);
+        } else {
+            initApp();
+        }
+    </script>
+</body>
+</html>
